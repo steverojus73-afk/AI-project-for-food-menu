@@ -1,0 +1,2282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6fb">
+  <meta name="description" content="Explore 40 Tamil Nadu favourites across vegetarian, non-vegetarian, dessert, and drink menus.">
+  <title>Tamil Nadu Food — Saffron &amp; Stone</title>
+  <style>
+:root {
+  color-scheme: light;
+  --cream: #f5f6fb;
+  --cream-deep: #eceef7;
+  --paper: #ffffff;
+  --orange: #c64540;
+  --orange-dark: #a93331;
+  --brown: #111111;
+  --brown-soft: #383838;
+  --sage: #287a6f;
+  --line: #dfe2ee;
+  --white: #ffffff;
+  --heading: "Playfair Display", Georgia, serif;
+  --body: "DM Sans", "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--cream); color: var(--brown); font-family: var(--body); font-size: 15px; line-height: 1.65; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+.container { width: min(1160px, calc(100% - 64px)); margin-inline: auto; }
+.section-pad { padding: 104px 0; }
+.skip-link { position: absolute; z-index: 20; top: 10px; left: 10px; padding: 10px 16px; background: var(--brown); color: var(--white); transform: translateY(-160%); }
+.skip-link:focus { transform: translateY(0); }
+
+.site-header { position: sticky; z-index: 10; top: 0; background: rgba(245, 246, 251, .97); border-bottom: 1px solid var(--line); }
+.header-inner { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+.brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; flex-shrink: 0; }
+.brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid var(--orange); border-radius: 50%; color: var(--orange); font-family: var(--heading); font-size: 14px; letter-spacing: -1px; }
+.brand-mark svg { width: 25px; height: 25px; }
+.brand-mark .logo-petal { fill: var(--orange); }
+.brand-mark .logo-core, .brand-mark .logo-stone { fill: var(--brown); }
+.brand-name { font-family: var(--heading); font-size: 19px; font-weight: 600; letter-spacing: -.3px; }
+.brand-name span { color: var(--orange); }
+.primary-nav { display: flex; align-items: center; gap: 32px; }
+.primary-nav > a:not(.cart-link) { position: relative; text-decoration: none; color: var(--brown-soft); font-size: 13px; font-weight: 600; transition: color .2s ease; }
+.primary-nav > a:not(.cart-link)::after { position: absolute; right: 0; bottom: -7px; left: 0; height: 1px; background: var(--orange); content: ""; transform: scaleX(0); transform-origin: left; transition: transform .2s ease; }
+.primary-nav > a:not(.cart-link):hover { color: var(--orange); }
+.primary-nav > a:not(.cart-link):hover::after { transform: scaleX(1); }
+.cart-link { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; font-size: 13px; font-weight: 700; }
+.cart-link svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6; }
+.cart-count { min-width: 21px; height: 21px; display: inline-grid; place-items: center; padding: 0 5px; border-radius: 50%; background: var(--orange); color: white; font-size: 11px; }
+.signin-link { padding: 8px 11px; border: 1px solid var(--orange); border-radius: 3px; background: transparent; color: var(--orange); text-decoration: none; font-size: 11px; font-weight: 700; cursor: pointer; transition: background .2s ease, color .2s ease; }
+.signin-link:hover { background: var(--orange); color: var(--white); }
+.signin-link:disabled { border-color: #b8b0aa; color: #847a73; cursor: not-allowed; opacity: .75; }
+.signin-link:disabled:hover { background: transparent; color: #847a73; }
+.account-dialog { width: min(440px, calc(100% - 32px)); max-width: 440px; padding: 28px; border: 1px solid var(--line); background: var(--paper); color: var(--brown); box-shadow: 0 18px 60px rgba(32, 22, 16, .28); }
+.account-dialog::backdrop { background: rgba(32, 22, 16, .62); }
+.account-dialog-close { position: absolute; top: 12px; right: 12px; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 50%; background: var(--white); color: var(--brown); cursor: pointer; font-size: 22px; line-height: 1; }
+.account-dialog-heading h2 { font-size: 36px; }
+.account-mode { display: grid; grid-template-columns: 1fr 1fr; margin: 22px 0 18px; border: 1px solid var(--line); }
+.account-mode-button { min-height: 42px; border: 0; background: transparent; color: var(--brown-soft); cursor: pointer; font-size: 12px; font-weight: 700; }
+.account-mode-button + .account-mode-button { border-left: 1px solid var(--line); }
+.account-mode-button.is-active { background: var(--cream-deep); color: var(--orange); }
+.account-form { display: grid; gap: 13px; }
+.account-form label { display: block; margin-bottom: 5px; font-size: 11px; font-weight: 700; }
+.account-form input { width: 100%; min-height: 46px; padding: 10px 11px; border: 1px solid var(--line); background: var(--white); color: var(--brown); }
+.account-name-field[hidden] { display: none; }
+.account-form-message { min-height: 20px; margin: 0; color: #b83243; font-size: 12px; }
+.account-submit { width: 100%; margin-top: 2px; }
+.auth-status { display: inline-flex; align-items: center; gap: 9px; font-size: 11px; }
+.auth-status[hidden], .auth-message[hidden] { display: none; }
+.auth-name { max-width: 130px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.signout-button { padding: 6px 9px; border: 1px solid var(--line); border-radius: 3px; background: transparent; color: var(--brown); cursor: pointer; font-size: 10px; font-weight: 700; }
+.signout-button:hover { border-color: var(--orange); color: var(--orange); }
+.auth-message { color: #b83243; font-size: 10px; }
+.nav-toggle { display: none; }
+
+.hero { position: relative; overflow: hidden; padding: 61px 0 83px; }
+.hero-inner { display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: clamp(42px, 7vw, 95px); }
+.hero-copy { position: relative; z-index: 1; padding: 20px 0 16px; }
+.eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 17px; color: var(--orange); font-size: 10px; font-weight: 700; letter-spacing: 1.65px; text-transform: uppercase; }
+.eyebrow-line { width: 28px; height: 1px; display: inline-block; background: currentColor; }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2 { margin-bottom: 0; font-family: var(--heading); font-weight: 500; letter-spacing: -1.6px; line-height: 1.11; }
+h1 { max-width: 530px; font-size: clamp(54px, 6vw, 79px); }
+h1 em, h2 em { color: var(--orange); font-weight: 500; }
+.hero-description { max-width: 435px; margin: 24px 0 25px; color: var(--brown-soft); font-size: 15px; line-height: 1.8; }
+.hero-actions { display: flex; align-items: center; gap: 27px; }
+.button { min-height: 49px; display: inline-flex; align-items: center; justify-content: center; gap: 19px; padding: 0 20px; border: 0; border-radius: 3px; text-decoration: none; cursor: pointer; font-size: 12px; font-weight: 700; transition: background .2s ease, transform .2s ease; }
+.button:hover { transform: translateY(-2px); }
+.button-primary { background: var(--orange); color: var(--white); }
+.button-primary:hover { background: var(--orange-dark); }
+.button-primary span { font-size: 16px; }
+.text-link { display: inline-flex; align-items: center; gap: 9px; color: var(--brown); text-decoration: none; font-size: 12px; font-weight: 700; }
+.text-link span { color: var(--orange); font-size: 16px; transition: transform .2s ease; }
+.text-link:hover span { transform: translateX(4px); }
+.hero-note { display: flex; align-items: center; gap: 12px; margin-top: 42px; color: var(--brown-soft); font-size: 11px; }
+.note-stars { color: var(--orange); font-size: 12px; letter-spacing: 2px; }
+.hero-image-wrap { position: relative; min-width: 0; padding: 0 0 23px; }
+.hero-image-wrap::before { display: none; }
+.hero-image { width: 100%; height: clamp(360px, 41vw, 505px); object-fit: cover; border-radius: 2px; }
+.image-stamp { display: none; }
+.stamp-spark { font-size: 20px; line-height: 1.1; }
+.hero-image-caption { position: absolute; right: 18px; bottom: 0; display: flex; align-items: center; gap: 8px; padding: 9px 13px; background: var(--paper); color: var(--brown-soft); font-size: 10px; }
+.caption-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--sage); }
+.hero-decoration { display: none; }
+
+.menu-section { background: var(--paper); }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 45px; }
+h2 { font-size: clamp(39px, 4.7vw, 58px); }
+.section-intro { max-width: 380px; margin: 0 0 5px; color: var(--brown-soft); font-size: 13px; line-height: 1.8; }
+.menu-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin: 43px 0 24px; border-bottom: 1px solid var(--line); }
+.filter-list { display: flex; align-items: center; gap: 8px; }
+.filter-button { display: inline-flex; align-items: center; gap: 7px; padding: 10px 14px 12px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--brown-soft); cursor: pointer; font-size: 12px; font-weight: 600; transition: color .2s ease, border-color .2s ease; }
+.filter-button:hover, .filter-button.is-active { border-bottom-color: var(--orange); color: var(--orange); }
+.filter-button span { color: #8d93aa; font-size: 9px; }
+.menu-search { display: flex; align-items: center; gap: 9px; }
+.menu-search label { color: var(--brown-soft); font-size: 10px; font-weight: 700; }
+.menu-search input { width: 210px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 2px; background: var(--white); color: var(--brown); font: inherit; font-size: 11px; }
+.menu-search input:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+.menu-search-page { margin: 0 0 23px; }
+.menu-empty { margin: 18px 0; color: var(--brown-soft); font-size: 13px; }
+.menu-empty[hidden] { display: none; }
+.menu-note { margin: 0 0 11px; color: var(--brown-soft); font-size: 10px; }
+.menu-note span { margin-right: 5px; color: var(--orange); }
+.category-pages { display: flex; flex-wrap: wrap; gap: 9px; margin: -8px 0 25px; }
+body[data-menu-category] .category-pages { margin-top: 20px; }
+.category-pages a { display: inline-flex; align-items: center; gap: 8px; padding: 7px 11px; border: 1px solid var(--line); background: var(--cream); color: var(--brown-soft); text-decoration: none; font-size: 10px; font-weight: 700; transition: border-color .2s ease, color .2s ease; }
+.category-pages a span { color: var(--orange); }
+.category-pages a:hover, .category-pages a[aria-current="page"] { border-color: var(--orange); color: var(--orange); }
+.drinks-feature { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; gap: 24px; margin: 28px 0 24px; padding: 22px 26px; background: #171a31; color: #f5f6fb; }
+.drinks-feature .eyebrow { margin-bottom: 8px; color: #ff9386; }
+.drinks-feature-copy > p:last-child { max-width: 330px; margin: 0; color: #e8eaf4; font-family: var(--heading); font-size: 19px; line-height: 1.45; }
+.drinks-feature-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.drinks-feature-list li { min-height: 72px; display: flex; flex-direction: column; justify-content: center; gap: 5px; padding: 10px 12px; border-left: 1px solid #535879; color: #f5f6fb; font-size: 11px; font-weight: 700; }
+.drinks-feature-list span { color: #ff9386; font-size: 9px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+.menu-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 27px 22px; }
+.menu-card { overflow: hidden; border: 1px solid var(--line); background: var(--white); cursor: pointer; }
+.menu-card:hover { border-color: #c3c8df; }
+.menu-card[hidden] { display: none; }
+.card-image-wrap { position: relative; overflow: hidden; height: 195px; background: var(--cream-deep); }
+.card-image-wrap img { width: 100%; height: 100%; object-fit: cover; }
+.dish-image-button { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: transparent; color: white; cursor: pointer; text-align: left; }
+.dish-image-hint { position: absolute; right: 10px; bottom: 10px; padding: 5px 9px; background: rgba(32, 36, 66, .9); color: white; font-size: 10px; font-weight: 600; }
+.category-tag { position: absolute; z-index: 1; top: 12px; left: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; background: rgba(255, 255, 255, .96); color: var(--brown); font-size: 9px; font-weight: 700; pointer-events: none; }
+.photo-credit { position: absolute; z-index: 2; right: 8px; bottom: 8px; left: 8px; overflow: hidden; padding: 5px 7px; background: rgba(32, 36, 66, .9); color: white; font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.photo-credit:hover, .photo-credit:focus-visible { background: rgba(32, 36, 66, .98); color: white; }
+.veg-mark, .nonveg-mark { width: 9px; height: 9px; border: 1px solid var(--sage); display: inline-block; position: relative; }
+.veg-mark::after { position: absolute; top: 2px; left: 2px; width: 3px; height: 3px; border-radius: 50%; background: var(--sage); content: ""; }
+.nonveg-mark { border-color: var(--orange); }
+.nonveg-mark::after { position: absolute; top: 2px; left: 2px; width: 3px; height: 3px; border-radius: 50%; background: var(--orange); content: ""; }
+.dessert-tag { color: var(--orange-dark); }
+.card-content { padding: 17px 17px 14px; }
+.card-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.card-title-row h3 { margin: 0; font-family: var(--heading); font-size: 19px; font-weight: 600; line-height: 1.3; }
+.price { flex-shrink: 0; color: var(--orange); font-size: 13px; font-weight: 700; }
+.card-content > p { min-height: 44px; margin: 9px 0 14px; color: var(--brown-soft); font-size: 11px; line-height: 1.7; }
+.menu-quantity-controls { display: flex; align-items: center; gap: 8px; }
+.quantity-adjust { width: 20px; height: 20px; display: inline-grid; flex-shrink: 0; place-items: center; padding: 0; border: 1px solid #c8cce0; border-radius: 50%; background: transparent; color: var(--orange); cursor: pointer; font-size: 15px; line-height: 1; }
+.quantity-adjust:disabled { opacity: .45; cursor: not-allowed; }
+.menu-quantity-status { min-width: 62px; color: var(--brown-soft); text-align: center; font-size: 10px; }
+.menu-quantity-status.is-added { color: var(--sage); font-weight: 700; }
+.add-button { display: inline-flex; align-items: center; gap: 7px; padding: 0; border: 0; background: none; color: var(--brown); cursor: pointer; font-size: 11px; font-weight: 700; }
+.add-button > span { width: 20px; height: 20px; display: inline-grid; place-items: center; border: 1px solid #c8cce0; border-radius: 50%; color: var(--orange); font-size: 16px; line-height: 1; transition: color .2s ease, background .2s ease; }
+.add-button:hover > span { background: var(--orange); color: white; }
+.add-button.is-added { color: var(--sage); }
+.add-button.is-added > span { border-color: var(--sage); background: var(--sage); color: white; font-size: 12px; }
+.dish-dialog { width: min(560px, calc(100% - 32px)); max-width: 560px; max-height: calc(100vh - 32px); padding: 0; overflow: auto; border: 1px solid var(--line); background: var(--paper); color: var(--brown); box-shadow: 0 18px 60px rgba(32, 22, 16, .28); }
+.dish-dialog::backdrop { background: rgba(32, 22, 16, .62); }
+.dish-dialog-close { position: absolute; z-index: 1; top: 12px; right: 12px; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 50%; background: var(--white); color: var(--brown); cursor: pointer; font-size: 24px; line-height: 1; }
+.dish-dialog-image { width: 100%; height: clamp(200px, 42vh, 300px); object-fit: cover; }
+.dish-dialog-content { padding: 22px 25px 26px; }
+.dish-dialog-category { display: inline-block; padding: 4px 9px; background: var(--cream-deep); color: var(--brown-soft); font-size: 10px; font-weight: 700; }
+.dish-dialog-title { margin: 10px 40px 5px 0; font-family: var(--heading); font-size: clamp(28px, 6vw, 36px); font-weight: 600; letter-spacing: -.5px; line-height: 1.2; }
+.dish-dialog-price { margin: 0 0 16px; color: var(--orange); font-size: 15px; font-weight: 700; }
+.dish-dialog-description-heading { margin: 0 0 5px; font-family: var(--heading); font-size: 18px; font-weight: 600; }
+.dish-dialog-description { margin: 0; color: var(--brown-soft); font-size: 13px; line-height: 1.75; }
+.cart-feedback { min-height: 20px; margin: 15px 0 0; color: var(--sage); font-size: 12px; }
+.cart-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(280px, .75fr); align-items: start; gap: 30px; margin-top: 32px; }
+.cart-panel { padding: 25px; border: 1px solid var(--line); background: var(--white); }
+.cart-panel h3 { margin-bottom: 18px; font-family: var(--heading); font-size: 23px; font-weight: 600; }
+.cart-items { margin: 0; padding: 0; list-style: none; }
+.cart-item { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 17px 0; border-top: 1px solid var(--line); }
+.cart-item:first-child { border-top: 0; }
+.cart-item-info { min-width: 0; }
+.cart-item-info h4 { margin: 0 0 4px; font-family: var(--heading); font-size: 17px; }
+.cart-item-info p { margin: 0; color: var(--brown-soft); font-size: 11px; }
+.cart-item-controls { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.cart-item-controls button { width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--brown); cursor: pointer; }
+.cart-item-controls button:hover { border-color: var(--orange); color: var(--orange); }
+.cart-item-quantity { min-width: 18px; text-align: center; font-size: 12px; font-weight: 700; }
+.cart-item-total { min-width: 70px; color: var(--orange-dark); text-align: right; font-size: 12px; font-weight: 700; }
+.cart-empty { margin: 0; color: var(--brown-soft); font-size: 13px; }
+.cart-empty[hidden], .checkout-form[hidden] { display: none; }
+.cart-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 0; border-top: 1px solid var(--line); font-size: 13px; }
+.cart-summary strong { color: var(--orange-dark); font-size: 17px; }
+.checkout-note { margin: 0 0 15px; color: var(--brown-soft); font-size: 11px; line-height: 1.7; }
+.checkout-form fieldset { display: grid; gap: 10px; margin: 0 0 18px; padding: 14px; border: 1px solid var(--line); }
+.checkout-form legend { padding: 0 5px; font-size: 11px; font-weight: 700; }
+.payment-option { display: flex; align-items: center; gap: 8px; color: var(--brown-soft); cursor: pointer; font-size: 12px; }
+.payment-option input { accent-color: var(--orange); }
+.checkout-form .button { width: 100%; }
+.cart-message { min-height: 20px; margin: 12px 0 0; color: var(--sage); font-size: 12px; }
+.cart-message.is-error { color: #b83243; }
+.feedback-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: start; gap: 24px; margin-top: 32px; }
+.feedback-panel { padding: 25px; border: 1px solid var(--line); background: var(--white); }
+.feedback-panel h3 { margin-bottom: 15px; font-family: var(--heading); font-size: 22px; font-weight: 600; }
+.feedback-order-status { margin: 0 0 12px; color: var(--brown-soft); font-size: 12px; line-height: 1.7; }
+.feedback-order-details { margin: 0; }
+.feedback-order-details > div { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 12px; }
+.feedback-order-details dt { color: var(--brown-soft); }
+.feedback-order-details dd { margin: 0; font-weight: 700; text-align: right; }
+.feedback-order-details[hidden] { display: none; }
+.feedback-form { padding: 25px; border: 1px solid var(--line); background: var(--white); }
+.feedback-form[hidden] { display: none; }
+.feedback-form fieldset { margin: 0 0 18px; padding: 14px; border: 1px solid var(--line); }
+.feedback-form legend { padding: 0 5px; font-size: 12px; font-weight: 700; }
+.feedback-rating-options { display: flex; flex-wrap: wrap; gap: 9px; margin: 7px 0 10px; }
+.feedback-rating-option { position: relative; width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid var(--line); background: var(--paper); cursor: pointer; }
+.feedback-rating-option input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.feedback-rating-option span { color: #a1a6b8; font-size: 25px; line-height: 1; }
+.feedback-rating-option input:checked + span { color: var(--orange); }
+.feedback-rating-option input:focus-visible + span { outline: 3px solid var(--orange); outline-offset: 3px; }
+.feedback-rating-hint, .feedback-note { color: var(--brown-soft); font-size: 11px; line-height: 1.7; }
+.feedback-form > label { display: block; margin-bottom: 6px; font-size: 11px; font-weight: 700; }
+.feedback-form textarea { width: 100%; min-height: 120px; margin-bottom: 17px; padding: 10px 11px; border: 1px solid var(--line); background: var(--paper); color: var(--brown); font-size: 12px; resize: vertical; }
+.feedback-note { margin: 12px 0 0; }
+.feedback-message { min-height: 20px; margin: 14px 0 0; color: var(--sage); font-size: 12px; }
+.feedback-message.is-error { color: #b83243; }
+.feedback-track-link { margin-top: 15px; }
+.support-layout { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 24px; max-width: 760px; margin-top: 32px; }
+.support-panel { padding: 25px; border: 1px solid var(--line); background: var(--white); }
+.support-panel h3 { margin-bottom: 12px; font-family: var(--heading); font-size: 24px; font-weight: 600; line-height: 1.3; }
+.support-panel .eyebrow { margin-bottom: 10px; }
+.support-description { margin-bottom: 18px; color: var(--brown-soft); font-size: 12px; line-height: 1.75; }
+.support-contacts { margin: 0 0 17px; }
+.support-contacts > div { display: grid; grid-template-columns: 115px minmax(0, 1fr); gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 11px; }
+.support-contacts dt { color: var(--brown-soft); }
+.support-contacts dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+.support-notice { margin: 0 0 17px; padding: 11px 13px; background: var(--cream); color: var(--brown-soft); font-size: 11px; line-height: 1.7; }
+.tracking-form { display: flex; align-items: end; gap: 12px; margin-top: 20px; }
+.tracking-field { min-width: 0; flex: 1; }
+.tracking-field label { display: block; margin-bottom: 6px; font-size: 11px; font-weight: 700; }
+.tracking-field input { width: 100%; min-height: 46px; padding: 10px 11px; border: 1px solid var(--line); background: var(--paper); color: var(--brown); font-size: 12px; }
+.tracking-form .button { min-height: 46px; padding: 0 15px; }
+.tracking-message { min-height: 20px; margin: 12px 0 0; color: var(--brown-soft); font-size: 11px; line-height: 1.7; }
+.tracking-message.is-error { color: #b83243; }
+.tracking-result { margin-top: 18px; padding: 16px; border: 1px solid var(--line); background: var(--paper); }
+.tracking-result[hidden] { display: none; }
+.tracking-current { margin: 0; color: var(--brown-soft); font-size: 12px; line-height: 1.7; }
+.tracking-current strong { color: var(--brown); }
+.tracking-timeline { margin: 18px 0 0 6px; padding: 0; list-style: none; }
+.tracking-timeline li { position: relative; min-height: 48px; padding: 0 0 17px 24px; border-left: 2px solid var(--line); color: #8a8fa4; font-size: 12px; }
+.tracking-timeline li:last-child { min-height: 0; padding-bottom: 0; border-left-color: transparent; }
+.tracking-timeline li::before { position: absolute; top: 2px; left: -7px; width: 10px; height: 10px; border: 1px solid #bcae9f; border-radius: 50%; background: var(--white); content: ""; }
+.tracking-timeline li.is-current { border-left-color: var(--orange); color: var(--brown); }
+.tracking-timeline li.is-current::before { border-color: var(--orange); background: var(--orange); }
+.tracking-timeline li span, .tracking-timeline li small { display: block; }
+.tracking-timeline li span { font-weight: 700; }
+.tracking-timeline li small { color: var(--brown-soft); font-size: 10px; }
+.tracking-page-layout { max-width: 760px; margin: 32px 0 25px; }
+.tracking-page-layout .tracking-panel { margin-bottom: 16px; }
+.tracking-feedback-link { width: fit-content; }
+
+.about-section { background: var(--cream-deep); }
+.about-layout { display: grid; grid-template-columns: 1fr .9fr; align-items: center; gap: clamp(50px, 9vw, 120px); }
+.about-photo { position: relative; padding: 0; }
+.about-photo::after { display: none; }
+.about-photo img { position: relative; z-index: 1; width: 100%; height: 430px; object-fit: cover; }
+.about-photo-label { display: none; }
+.about-copy h2 { max-width: 490px; margin-bottom: 22px; }
+.about-copy > p:not(.eyebrow) { max-width: 470px; color: var(--brown-soft); font-size: 13px; line-height: 1.85; }
+.about-copy .about-lead { color: var(--brown) !important; font-size: 16px !important; line-height: 1.75 !important; }
+.about-signoff { display: flex; align-items: center; gap: 10px; margin: 25px 0 24px; color: var(--orange-dark); font-family: var(--heading); font-size: 15px; font-style: italic; }
+.signoff-rule { width: 27px; height: 1px; background: var(--orange); }
+
+.contact-section { background: #202442; color: #f5f6fb; }
+.contact-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(50px, 9vw, 120px); align-items: start; }
+.contact-copy .eyebrow { color: #ff9386; }
+.contact-copy h2 { max-width: 440px; margin-bottom: 18px; }
+.contact-copy h2 em { color: #ff9386; }
+.contact-copy > p:not(.eyebrow) { max-width: 390px; margin-bottom: 30px; color: #d3c3b4; font-size: 13px; line-height: 1.85; }
+.contact-detail { display: flex; align-items: flex-start; gap: 13px; margin: 0 0 18px; color: #e9ded3; font-size: 12px; line-height: 1.7; }
+.detail-icon { width: 26px; height: 26px; display: inline-grid; flex-shrink: 0; place-items: center; border: 1px solid #535879; border-radius: 50%; color: #ff9386; font-size: 15px; }
+.contact-email { display: inline-block; margin-top: 4px; color: #ff9386; font-size: 12px; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.contact-form { padding: 31px; background: var(--paper); color: var(--brown); }
+.form-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 22px; font-family: var(--heading); font-size: 22px; }
+.form-heading span:last-child { color: var(--orange); font-size: 19px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
+.form-field { display: flex; flex-direction: column; margin-bottom: 15px; }
+.form-field label { margin-bottom: 6px; font-size: 10px; font-weight: 700; }
+.form-field label span { color: var(--orange); }
+.form-field input, .form-field select, .form-field textarea { width: 100%; min-height: 42px; padding: 10px 11px; border: 1px solid var(--line); border-radius: 2px; background: var(--white); color: var(--brown); font-size: 12px; }
+.form-field textarea { min-height: 93px; resize: vertical; }
+.form-field input[aria-invalid="true"], .form-field textarea[aria-invalid="true"] { border-color: #b83243; }
+.field-error { min-height: 0; margin-top: 4px; color: #b83243; font-size: 10px; }
+.field-error:not(:empty) { min-height: 14px; }
+.submit-button { width: 100%; margin-top: 2px; }
+.form-feedback { min-height: 18px; margin: 10px 0 0; color: var(--sage); font-size: 11px; }
+.form-feedback.is-error { color: #b83243; }
+.form-required { margin: 4px 0 0; color: var(--brown-soft); font-size: 9px; }
+
+.site-footer { background: #171a31; color: #e8eaf4; }
+.footer-main { min-height: 138px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.footer-brand .brand-mark { border-color: #f06459; color: #f58b7e; }
+.footer-brand .brand-mark .logo-petal { fill: #f58b7e; }
+.footer-brand .brand-mark .logo-core, .footer-brand .brand-mark .logo-stone { fill: #f5f6fb; }
+.footer-brand .brand-name { color: #f5f6fb; font-size: 17px; }
+.footer-brand .brand-name span { color: #f58b7e; }
+.footer-main > p { margin: 0; color: #bbc0d6; font-family: var(--heading); font-size: 14px; font-style: italic; line-height: 1.6; }
+.footer-links { display: flex; gap: 21px; }
+.footer-links a, .back-top { color: #d3d6e5; font-size: 10px; text-decoration: none; }
+.footer-links a:hover, .back-top:hover { color: #f58b7e; }
+.back-top { display: flex; align-items: center; gap: 9px; }
+.back-top span { color: #f58b7e; font-size: 16px; }
+.footer-bottom { min-height: 48px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #373b59; color: #aeb3cc; font-size: 9px; }
+
+@media (min-width: 1400px) {
+  .hero { padding-block: 78px 95px; }
+}
+@media (max-width: 900px) {
+  .container { width: min(100% - 48px, 760px); }
+  .header-inner { gap: 16px; }
+  .primary-nav { gap: 12px; }
+  .signin-link { padding: 6px 8px; font-size: 10px; }
+  .hero { padding: 51px 0 68px; }
+  .hero-inner { gap: 40px; }
+  .hero-image { height: 390px; }
+  .menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about-layout, .contact-layout { gap: 48px; }
+  .about-photo img { height: 390px; }
+  .footer-main { flex-wrap: wrap; padding-block: 28px; }
+}
+@media (max-width: 640px) {
+  html { scroll-padding-top: 70px; }
+  .container { width: calc(100% - 40px); }
+  .section-pad { padding: 72px 0; }
+  .header-inner { min-height: 68px; }
+  .brand { gap: 8px; }
+  .brand-mark { width: 35px; height: 35px; }
+  .brand-name { font-size: 17px; }
+  .nav-toggle { width: 42px; height: 42px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border: 1px solid var(--line); border-radius: 2px; background: transparent; cursor: pointer; }
+  .nav-toggle span { width: 17px; height: 1.5px; background: var(--brown); transition: transform .2s ease, opacity .2s ease; }
+  .nav-toggle[aria-expanded="true"] span:first-child { transform: translateY(6.5px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded="true"] span:last-child { transform: translateY(-6.5px) rotate(-45deg); }
+  .primary-nav { position: absolute; top: calc(100% + 1px); right: 0; left: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px 16px; border-bottom: 1px solid var(--line); background: var(--cream); box-shadow: 0 12px 20px rgba(32, 36, 66, .12); }
+  .primary-nav.is-open { display: flex; }
+  .primary-nav > a:not(.cart-link) { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+  .primary-nav > a:not(.cart-link)::after { display: none; }
+  .cart-link { align-self: flex-start; padding-top: 14px; }
+  .hero { padding: 39px 0 57px; }
+  .hero-inner { grid-template-columns: 1fr; gap: 36px; }
+  .hero-copy { padding: 0; }
+  h1 { font-size: clamp(49px, 13vw, 68px); }
+  .hero-description { max-width: 430px; margin: 19px 0 21px; font-size: 13px; }
+  .hero-note { margin-top: 28px; }
+  .hero-image-wrap { margin-left: 9px; padding-left: 0; }
+  .hero-image-wrap::before { top: 13px; right: -9px; bottom: 12px; left: 12px; }
+  .hero-image { height: clamp(260px, 77vw, 380px); }
+  .image-stamp { top: 20px; left: -10px; width: 78px; height: 78px; font-size: 7px; transform: none; }
+  .stamp-spark { font-size: 16px; }
+  .hero-image-caption { right: 8px; font-size: 9px; }
+  .section-heading { display: block; }
+  h2 { font-size: clamp(39px, 10vw, 51px); }
+  .section-intro { margin: 18px 0 0; font-size: 12px; }
+  .drinks-feature { grid-template-columns: 1fr; gap: 16px; margin: 22px 0; padding: 18px; }
+  .drinks-feature-list { grid-template-columns: 1fr; gap: 0; }
+  .drinks-feature-list li { min-height: 0; padding: 10px 0 10px 12px; }
+  .menu-toolbar { align-items: flex-start; flex-direction: column; gap: 11px; margin: 29px 0 19px; }
+  .category-pages { gap: 7px; margin: 0 0 18px; }
+  body[data-menu-category] .category-pages { margin-top: 16px; }
+  .category-pages a { padding: 7px 9px; font-size: 9px; }
+  .filter-list { width: 100%; gap: 0; overflow-x: auto; }
+  .filter-button { flex: 0 0 auto; padding: 10px 11px 11px; font-size: 11px; }
+  .menu-search { width: 100%; }
+  .menu-search input { flex: 1; width: auto; min-width: 0; }
+  .menu-search-page { margin: 0 0 18px; }
+  .menu-note { align-self: flex-end; margin-bottom: 8px; }
+  .menu-grid { grid-template-columns: 1fr; gap: 17px; }
+  .feedback-layout { grid-template-columns: 1fr; gap: 16px; margin-top: 23px; }
+  .feedback-panel, .feedback-form { padding: 20px 17px; }
+  .support-layout { grid-template-columns: 1fr; gap: 16px; margin-top: 23px; }
+  .support-panel { padding: 20px 17px; }
+  .tracking-page-layout { margin-top: 23px; }
+  .tracking-form { align-items: stretch; flex-direction: column; }
+  .tracking-form .button { align-self: flex-start; }
+  .card-image-wrap { height: clamp(190px, 60vw, 270px); }
+  .card-content { padding: 15px 15px 13px; }
+  .card-content > p { min-height: auto; }
+  .about-layout, .contact-layout { grid-template-columns: 1fr; gap: 41px; }
+  .cart-layout { grid-template-columns: 1fr; gap: 17px; }
+  .cart-panel { padding: 21px 17px; }
+  .cart-item { align-items: flex-start; flex-wrap: wrap; gap: 10px; }
+  .cart-item-controls { margin-left: auto; }
+  .about-photo { margin-right: 10px; }
+  .about-photo img { height: clamp(290px, 84vw, 400px); }
+  .about-photo-label { right: -9px; bottom: 35px; padding: 13px 16px; font-size: 16px; }
+  .about-copy h2 { margin-bottom: 17px; }
+  .about-copy > p:not(.eyebrow) { font-size: 12px; }
+  .about-copy .about-lead { font-size: 14px !important; }
+  .contact-layout { gap: 31px; }
+  .contact-form { padding: 23px 19px; }
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+  .form-row .form-field { margin-bottom: 13px; }
+  .footer-main { align-items: flex-start; flex-direction: column; gap: 18px; padding-block: 29px; }
+  .footer-links { flex-wrap: wrap; gap: 16px; }
+  .footer-bottom { min-height: 56px; gap: 10px; font-size: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
+
+  </style>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#home" aria-label="Saffron and Stone home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><g><path class="logo-petal" d="M20 3.5c4.1 5 4.1 8.6 0 13.2-4.1-4.6-4.1-8.2 0-13.2Z"/><path class="logo-petal" d="M36.5 20c-5 4.1-8.6 4.1-13.2 0 4.6-4.1 8.2-4.1 13.2 0Z"/><path class="logo-petal" d="M20 36.5c-4.1-5-4.1-8.6 0-13.2 4.1 4.6 4.1 8.2 0 13.2Z"/><path class="logo-petal" d="M3.5 20c5-4.1 8.6-4.1 13.2 0-4.6 4.1-8.2 4.1-13.2 0Z"/><path class="logo-petal" d="M8.3 8.3c6.4.4 8.9 2.9 9.3 9.3-6.4-.4-8.9-2.9-9.3-9.3Z"/><path class="logo-petal" d="M31.7 8.3c-.4 6.4-2.9 8.9-9.3 9.3.4-6.4 2.9-8.9 9.3-9.3Z"/></g><circle class="logo-core" cx="20" cy="20" r="2.2"/><path class="logo-stone" d="M12 32.2c2.4-2.1 13.6-2.1 16 0-2.1 3.1-13.9 3.1-16 0Z"/></svg></span>
+        <span class="brand-name">Saffron <span>&amp;</span> Stone</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+        <a href="support.html">Support</a>
+        <button class="signin-link" id="signin-link" type="button">Sign in</button>
+        <div class="auth-status" id="auth-status" hidden>
+          <span class="auth-name" id="auth-name"></span>
+          <button class="signout-button" id="signout-button" type="button">Sign out</button>
+        </div>
+        <span class="auth-message" id="auth-message" role="status" hidden></span>
+        <a class="cart-link" href="cart.html" aria-label="Cart, 0 items">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+          <span>Cart</span><span class="cart-count" aria-live="polite">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A taste of Tamil Nadu</p>
+          <h1 id="hero-title">Tamil Nadu.<br><em>Served with love.</em></h1>
+          <p class="hero-description">From crisp dosai and Chettinad spices to a frothy cup of filter coffee, enjoy familiar favourites made for sharing.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">Explore our menu <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#about">Our story <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-note"><span class="note-stars" aria-hidden="true">★★★★★</span><span>Made fresh, shared happily</span></div>
+        </div>
+        <div class="hero-image-wrap">
+          <img class="hero-image" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A colorful, freshly prepared meal served at the table">
+          <div class="image-stamp" aria-label="Fresh from our kitchen">
+            <span>FRESH</span><span class="stamp-spark" aria-hidden="true">✳</span><span>FROM OUR KITCHEN</span>
+          </div>
+          <div class="hero-image-caption"><span class="caption-dot"></span> Thoughtfully made, every day</div>
+        </div>
+      </div>
+      <div class="hero-decoration" aria-hidden="true">✳</div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Tamil Nadu favourites</p>
+            <h2 id="menu-title">Made to be <em>enjoyed.</em></h2>
+          </div>
+          <p class="section-intro">Explore homestyle tiffin, hearty regional curries, traditional sweets, and refreshing local drinks.</p>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="filter-list" role="group" aria-label="Filter menu by category">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span>40</span></button>
+            <button class="filter-button" type="button" data-filter="veg" aria-pressed="false">Veg</button>
+            <button class="filter-button" type="button" data-filter="non-veg" aria-pressed="false">Non-Veg</button>
+            <button class="filter-button" type="button" data-filter="desserts" aria-pressed="false">Desserts</button>
+            <button class="filter-button" type="button" data-filter="drinks" aria-pressed="false">Drinks</button>
+          </div>
+          <div class="menu-search">
+            <label for="menu-search">Search dishes</label>
+            <input id="menu-search" type="search" autocomplete="off" placeholder="Try Masala Dosa">
+          </div>
+          <p class="menu-note"><span aria-hidden="true">✳</span> Made fresh to order</p>
+        </div>
+
+        <nav class="category-pages" aria-label="Explore menu pages">
+          <a href="veg.html">Veg menu <span aria-hidden="true">→</span></a>
+          <a href="non-veg.html">Non-Veg menu <span aria-hidden="true">→</span></a>
+          <a href="desserts.html">Desserts menu <span aria-hidden="true">→</span></a>
+          <a href="drinks.html">Drinks menu <span aria-hidden="true">→</span></a>
+        </nav>
+
+        <div class="menu-grid" id="menu-items" aria-live="polite">
+        </div>
+        <p class="menu-empty" id="menu-empty" role="status" hidden>No dishes match your search. Try another name.</p>
+        <p class="cart-feedback" id="cart-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="about-photo">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="A warmly lit restaurant dining room ready to welcome guests" loading="lazy">
+          <div class="about-photo-label"><span>Gather</span><span>around</span><span>the table.</span></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A little about us</p>
+          <h2 id="about-title">Food tastes better <em>together.</em></h2>
+          <p class="about-lead">We're a neighborhood restaurant with a simple idea: make honest, generous food and give people a lovely place to enjoy it.</p>
+          <p>Our kitchen follows the seasons, works with local growers, and makes the things we can from scratch. Nothing fussy — just thoughtful cooking, warm service, and a table that feels like yours.</p>
+          <div class="about-signoff"><span class="signoff-rule"></span><span>Come as you are. Leave a little happier.</span></div>
+          <a class="text-link" href="#contact">We'd love to meet you <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Say hello</p>
+          <h2 id="contact-title">Let's make it <em>a meal.</em></h2>
+          <p>Planning something special, placing an order, or just have a question? Leave us a note and we'll get back to you soon.</p>
+          <div class="contact-detail"><span class="detail-icon" aria-hidden="true">⌖</span><span>18 Market Street<br>Brooklyn, NY 11211</span></div>
+          <div class="contact-detail"><span class="detail-icon" aria-hidden="true">◷</span><span>Tue–Sun, 11:30 am–10 pm<br>Brunch on weekends</span></div>
+          <a class="contact-email" href="mailto:hello@saffronandstone.example">hello@saffronandstone.example</a>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-heading"><span>Drop us a line</span><span aria-hidden="true">✳</span></div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Your name <span aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+              <small class="field-error" id="name-error"></small>
+            </div>
+            <div class="form-field">
+              <label for="email">Email address <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+              <small class="field-error" id="email-error"></small>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="subject">What can we help with?</label>
+            <select id="subject" name="subject">
+              <option value="">Choose a topic</option>
+              <option value="order">An order</option>
+              <option value="event">A gathering or event</option>
+              <option value="question">A general question</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="message">Your message <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="4" required aria-describedby="message-error"></textarea>
+            <small class="field-error" id="message-error"></small>
+          </div>
+          <button class="button button-primary submit-button" type="submit">Send your message <span aria-hidden="true">↗</span></button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          <p class="form-required">* Required fields</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><g><path class="logo-petal" d="M20 3.5c4.1 5 4.1 8.6 0 13.2-4.1-4.6-4.1-8.2 0-13.2Z"/><path class="logo-petal" d="M36.5 20c-5 4.1-8.6 4.1-13.2 0 4.6-4.1 8.2-4.1 13.2 0Z"/><path class="logo-petal" d="M20 36.5c-4.1-5-4.1-8.6 0-13.2 4.1 4.6 4.1 8.2 0 13.2Z"/><path class="logo-petal" d="M3.5 20c5-4.1 8.6-4.1 13.2 0-4.6 4.1-8.2 4.1-13.2 0Z"/><path class="logo-petal" d="M8.3 8.3c6.4.4 8.9 2.9 9.3 9.3-6.4-.4-8.9-2.9-9.3-9.3Z"/><path class="logo-petal" d="M31.7 8.3c-.4 6.4-2.9 8.9-9.3 9.3.4-6.4 2.9-8.9 9.3-9.3Z"/></g><circle class="logo-core" cx="20" cy="20" r="2.2"/><path class="logo-stone" d="M12 32.2c2.4-2.1 13.6-2.1 16 0-2.1 3.1-13.9 3.1-16 0Z"/></svg></span>
+        <span class="brand-name">Saffron <span>&amp;</span> Stone</span>
+      </a>
+      <p>Good food, good company.<br>Always room at the table.</p>
+      <div class="footer-links"><a href="#menu">Menu</a><a href="#about">Our story</a><a href="#contact">Get in touch</a></div>
+      <a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="current-year"></span> Saffron &amp; Stone &middot; Created by Sarvesh SS</span><span>Made with care, served with love.</span></div>
+  </footer>
+  <script defer>
+window.restaurantMenuPhotoOverrides = {
+  "Masala Dosa": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Masala_dosa_%2810915%29.jpg/960px-Masala_dosa_%2810915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Masala_dosa_(10915).jpg",
+    "artist": "Afsarnayakkan",
+    "license": "CC BY-SA 4.0"
+  },
+  "Idli Sambar": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Idli_sambar_plate_on_9th_march_2025.jpg/960px-Idli_sambar_plate_on_9th_march_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Idli_sambar_plate_on_9th_march_2025.jpg",
+    "artist": "Herdaisymione",
+    "license": "CC BY-SA 4.0"
+  },
+  "Medu Vada": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Medu_vada_%281%29.jpg/960px-Medu_vada_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Medu_vada_(1).jpg",
+    "artist": "Dolon Prova",
+    "license": "CC BY-SA 4.0"
+  },
+  "Onion Uttapam": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Onion_Uttapam_with_butter.jpg/960px-Onion_Uttapam_with_butter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Onion_Uttapam_with_butter.jpg",
+    "artist": "Pullak Parag Khetan",
+    "license": "CC BY-SA 4.0"
+  },
+  "Kuzhi Paniyaram": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Kuzhi_Paniyaram_India_b.jpg/960px-Kuzhi_Paniyaram_India_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuzhi_Paniyaram_India_b.jpg",
+    "artist": "Divya Kudua",
+    "license": "CC BY 2.0"
+  },
+  "Curd Rice": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Curd_rice_seasoned_with_spices.JPG/960px-Curd_rice_seasoned_with_spices.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Curd_rice_seasoned_with_spices.JPG",
+    "artist": "Nithyasrm",
+    "license": "CC BY-SA 4.0"
+  },
+  "Sambar Vadai": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Vadai%26Sambar.jpg/960px-Vadai%26Sambar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Vadai%26Sambar.jpg",
+    "artist": "Dilip Muralidaran from Chennai, India",
+    "license": "CC BY 2.0"
+  },
+  "Chettinad Chicken Curry": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Chicken_Chettinadu_-_Calcutta_16_2026-07-11.jpg/960px-Chicken_Chettinadu_-_Calcutta_16_2026-07-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Chettinadu_-_Calcutta_16_2026-07-11.jpg",
+    "artist": "Andy Li",
+    "license": "CC0"
+  },
+  "Dindigul Chicken Biryani": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Chicken_Biryani_%21%21.jpg/960px-Chicken_Biryani_%21%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Biryani_!!.jpg",
+    "artist": "Arul Raj C",
+    "license": "CC BY-SA 4.0"
+  },
+  "Meen Kuzhambu": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sheela_Meen_Kuzhambu.JPG/960px-Sheela_Meen_Kuzhambu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Sheela_Meen_Kuzhambu.JPG",
+    "artist": "Kalaiselvi Murugesan",
+    "license": "CC BY-SA 4.0"
+  },
+  "Ambur Mutton Biryani": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ambur_Mutton_Briyani.jpg/960px-Ambur_Mutton_Briyani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Ambur_Mutton_Briyani.jpg",
+    "artist": "Sreenorainee",
+    "license": "CC BY-SA 4.0"
+  },
+  "Madurai Kari Dosa": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Madurai_kari_dosa.jpg/960px-Madurai_kari_dosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Madurai_kari_dosa.jpg",
+    "artist": "Dharani 31",
+    "license": "CC BY-SA 4.0"
+  },
+  "Sakkarai Pongal": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ven_Pongal_%26_sakkarai_pongal_with_vada_%26_bonda.jpg/960px-Ven_Pongal_%26_sakkarai_pongal_with_vada_%26_bonda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Ven_Pongal_%26_sakkarai_pongal_with_vada_%26_bonda.jpg",
+    "artist": "Raamsanjay",
+    "license": "CC BY-SA 4.0"
+  },
+  "Mysore Pak": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Mysore_Pak_by_Dr._Raju_Kasambe_DSCN8105_02.jpg/960px-Mysore_Pak_by_Dr._Raju_Kasambe_DSCN8105_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Mysore_Pak_by_Dr._Raju_Kasambe_DSCN8105_02.jpg",
+    "artist": "Dr. Raju Kasambe",
+    "license": "CC BY-SA 4.0"
+  },
+  "Kadalai Mittai": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Kadalai_mittai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Kadalai_mittai.jpg",
+    "artist": "இவான்",
+    "license": "CC BY-SA 4.0"
+  },
+  "Madurai Jigarthanda": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Madurai_Jigarthanda.jpg/960px-Madurai_Jigarthanda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Madurai_Jigarthanda.jpg",
+    "artist": "Srini297",
+    "license": "CC BY-SA 4.0"
+  },
+  "Panakam": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Panagam_picture.JPG/960px-Panagam_picture.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Panagam_picture.JPG",
+    "artist": "Nithyasrm",
+    "license": "CC BY-SA 4.0"
+  },
+  "Masala Chai": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Masala_Chai.JPG/960px-Masala_Chai.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Masala_Chai.JPG",
+    "artist": "Miansari66",
+    "license": "Public domain"
+  },
+  "Ginger Tea": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/A_Cup_Of_Ginger_Tea.jpg/960px-A_Cup_Of_Ginger_Tea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Cup_Of_Ginger_Tea.jpg",
+    "artist": "ওয়ালিদ ভূইয়া",
+    "license": "CC0"
+  },
+  "Sukku Tea": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sukkumalli_Coffee_or_Dry_Ginger_Coffee.jpg/960px-Sukkumalli_Coffee_or_Dry_Ginger_Coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Sukkumalli_Coffee_or_Dry_Ginger_Coffee.jpg",
+    "artist": "Gems Keerthiga",
+    "license": "CC BY-SA 4.0"
+  },
+  "Neer Mor": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Buttermilk_and_lassi.jpg/960px-Buttermilk_and_lassi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Buttermilk_and_lassi.jpg",
+    "artist": "Hari mahendara",
+    "license": "CC BY-SA 4.0"
+  },
+  "Spiced Buttermilk": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Chaach.JPG/960px-Chaach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaach.JPG",
+    "artist": "Rayraider",
+    "license": "CC BY-SA 4.0"
+  },
+  "Sukku Malli Coffee": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sukkumalli_Coffee_or_Dry_Ginger_Coffee.jpg/960px-Sukkumalli_Coffee_or_Dry_Ginger_Coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Sukkumalli_Coffee_or_Dry_Ginger_Coffee.jpg",
+    "artist": "Gems Keerthiga",
+    "license": "CC BY-SA 4.0"
+  },
+  "Nannari Sarbath": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Nannari_sarbath_with_Sabja_seeds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Nannari_sarbath_with_Sabja_seeds.jpg",
+    "artist": "V.S.Pooja",
+    "license": "CC BY-SA 4.0"
+  },
+  "Chicken 65": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Chicken_65%2C_Kerala.jpg/960px-Chicken_65%2C_Kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_65,_Kerala.jpg",
+    "artist": "Vis M",
+    "license": "CC BY-SA 4.0"
+  },
+  "Prawn Thokku": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Prawn_thokku.jpg/960px-Prawn_thokku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Prawn_thokku.jpg",
+    "artist": "Vijinagi",
+    "license": "CC BY-SA 4.0"
+  },
+  "Vanjaram Fish Fry": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Seer_Fish_Fry.JPG/960px-Seer_Fish_Fry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Seer_Fish_Fry.JPG",
+    "artist": "Nithin bolar k",
+    "license": "CC BY-SA 3.0"
+  },
+  "Adhirasam": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Adhirasam.jpeg/960px-Adhirasam.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Adhirasam.jpeg",
+    "artist": "DSwathika",
+    "license": "CC BY-SA 4.0"
+  },
+  "Paal Kozhukattai": {
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Paal_Kozhukattai.JPG/960px-Paal_Kozhukattai.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Paal_Kozhukattai.JPG",
+    "artist": "Balaji Sakthivel",
+    "license": "CC BY-SA 4.0"
+  }
+};
+
+"use strict";
+
+window.restaurantMenuItems = [
+  {
+    category: "veg",
+    name: "Ghee Pongal",
+    price: 119,
+    description: "Soft rice and moong dal simmered with pepper, cumin, cashews, and ghee.",
+    image: "https://images.pexels.com/photos/30519625/pexels-photo-30519625.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating ghee pongal"
+  },
+  {
+    category: "veg",
+    name: "Masala Dosa",
+    price: 149,
+    description: "Crisp rice crepe filled with spiced potato, served with sambar and chutney.",
+    image: "https://images.pexels.com/photos/12392915/pexels-photo-12392915.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating masala dosa"
+  },
+  {
+    category: "veg",
+    name: "Idli Sambar",
+    price: 99,
+    description: "Steamed rice cakes served with lentil sambar and coconut chutney.",
+    image: "https://images.pexels.com/photos/35514447/pexels-photo-35514447.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating idli sambar"
+  },
+  {
+    category: "veg",
+    name: "Medu Vada",
+    price: 79,
+    description: "Crisp lentil doughnuts with a fluffy centre, served with sambar and chutney.",
+    image: "https://images.pexels.com/photos/38201889/pexels-photo-38201889.png?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating medu vada"
+  },
+  {
+    category: "veg",
+    name: "Onion Uttapam",
+    price: 139,
+    description: "A soft, savoury rice pancake topped with onion, green chilli, and herbs.",
+    image: "https://images.pexels.com/photos/36854500/pexels-photo-36854500.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating onion uttapam"
+  },
+  {
+    category: "veg",
+    name: "Kuzhi Paniyaram",
+    price: 129,
+    description: "Golden, bite-size rice and lentil dumplings with curry leaves and chutney.",
+    image: "https://images.pexels.com/photos/38684628/pexels-photo-38684628.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating kuzhi paniyaram"
+  },
+  {
+    category: "veg",
+    name: "Vegetable Kothu Parotta",
+    price: 169,
+    description: "Chopped flaky parotta tossed with vegetables, spices, and a little salna.",
+    image: "https://images.pexels.com/photos/35071814/pexels-photo-35071814.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating vegetable kothu parotta"
+  },
+  {
+    category: "veg",
+    name: "Lemon Rice",
+    price: 109,
+    description: "Rice tempered with lemon, turmeric, mustard seeds, peanuts, and curry leaves.",
+    image: "https://images.pexels.com/photos/6129131/pexels-photo-6129131.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating lemon rice"
+  },
+  {
+    category: "veg",
+    name: "Curd Rice",
+    price: 99,
+    description: "Cooling rice and yogurt finished with ginger, mustard seeds, and curry leaves.",
+    image: "https://images.pexels.com/photos/29684991/pexels-photo-29684991.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating curd rice"
+  },
+  {
+    category: "veg",
+    name: "Sambar Vadai",
+    price: 99,
+    description: "Lentil vadai soaked in hearty sambar and topped with fresh coriander.",
+    image: "https://images.pexels.com/photos/20422132/pexels-photo-20422132.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating sambar vadai"
+  },
+  {
+    category: "non-veg",
+    name: "Chettinad Chicken Curry",
+    price: 279,
+    description: "Chicken simmered with roasted Chettinad spices, coconut, and curry leaves.",
+    image: "https://images.pexels.com/photos/29684985/pexels-photo-29684985.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating Chettinad chicken curry"
+  },
+  {
+    category: "non-veg",
+    name: "Dindigul Chicken Biryani",
+    price: 269,
+    description: "Fragrant seeraga samba rice cooked with spiced chicken and herbs.",
+    image: "https://images.pexels.com/photos/28674660/pexels-photo-28674660.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating Dindigul chicken biryani"
+  },
+  {
+    category: "non-veg",
+    name: "Meen Kuzhambu",
+    price: 279,
+    description: "Fish simmered in a tangy tamarind gravy with tomatoes and spices.",
+    image: "https://images.pexels.com/photos/12081454/pexels-photo-12081454.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating meen kuzhambu"
+  },
+  {
+    category: "non-veg",
+    name: "Ambur Mutton Biryani",
+    price: 329,
+    description: "Tender mutton and aromatic seeraga samba rice, served with onion raita.",
+    image: "https://images.pexels.com/photos/9609863/pexels-photo-9609863.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating Ambur mutton biryani"
+  },
+  {
+    category: "non-veg",
+    name: "Madurai Kari Dosa",
+    price: 249,
+    description: "A hearty dosa layered with spiced minced mutton and egg.",
+    image: "https://images.pexels.com/photos/20422123/pexels-photo-20422123.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating Madurai kari dosa"
+  },
+  {
+    category: "non-veg",
+    name: "Mutton Chukka",
+    price: 299,
+    description: "Dry-roasted mutton tossed with black pepper, onion, and curry leaves.",
+    image: "https://images.pexels.com/photos/28674568/pexels-photo-28674568.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating mutton chukka"
+  },
+  {
+    category: "non-veg",
+    name: "Vanjaram Fish Fry",
+    price: 299,
+    description: "Kingfish rubbed with chilli and spices, then pan-fried until crisp.",
+    image: "https://images.pexels.com/photos/35267272/pexels-photo-35267272.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating vanjaram fish fry"
+  },
+  {
+    category: "non-veg",
+    name: "Chicken 65",
+    price: 219,
+    description: "Bite-size chicken marinated with chilli, ginger, garlic, and curry leaves.",
+    image: "https://images.pexels.com/photos/7353388/pexels-photo-7353388.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating chicken 65"
+  },
+  {
+    category: "non-veg",
+    name: "Prawn Thokku",
+    price: 329,
+    description: "Prawns cooked in a bold onion, tomato, tamarind, and spice masala.",
+    image: "https://images.pexels.com/photos/33695695/pexels-photo-33695695.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating prawn thokku"
+  },
+  {
+    category: "non-veg",
+    name: "Nattu Kozhi Pepper Fry",
+    price: 319,
+    description: "Country chicken slow-cooked with crushed pepper and warming spices.",
+    image: "https://images.pexels.com/photos/25884476/pexels-photo-25884476.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating nattu kozhi pepper fry"
+  },
+  {
+    category: "desserts",
+    name: "Tirunelveli Halwa",
+    price: 119,
+    description: "Glossy wheat halwa slow-cooked with ghee and crunchy cashews.",
+    image: "https://images.pexels.com/photos/39798775/pexels-photo-39798775.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating Tirunelveli halwa"
+  },
+  {
+    category: "desserts",
+    name: "Adhirasam",
+    price: 89,
+    description: "A traditional rice-flour and jaggery sweet, gently fried until golden.",
+    image: "https://images.pexels.com/photos/37941274/pexels-photo-37941274.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating adhirasam"
+  },
+  {
+    category: "desserts",
+    name: "Paal Kozhukattai",
+    price: 109,
+    description: "Soft rice-flour dumplings simmered in sweet coconut milk.",
+    image: "https://images.pexels.com/photos/34682283/pexels-photo-34682283.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating paal kozhukattai"
+  },
+  {
+    category: "desserts",
+    name: "Badam Halwa",
+    price: 139,
+    description: "Rich almond halwa cooked slowly with ghee and a hint of cardamom.",
+    image: "https://images.pexels.com/photos/20689161/pexels-photo-20689161.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating badam halwa"
+  },
+  {
+    category: "desserts",
+    name: "Jangiri",
+    price: 79,
+    description: "Crisp, flower-shaped urad dal sweet soaked in fragrant sugar syrup.",
+    image: "https://images.pexels.com/photos/5807980/pexels-photo-5807980.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating jangiri"
+  },
+  {
+    category: "desserts",
+    name: "Sakkarai Pongal",
+    price: 99,
+    description: "Rice and lentils cooked with jaggery, ghee, cashews, and cardamom.",
+    image: "https://images.pexels.com/photos/30519624/pexels-photo-30519624.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating sakkarai pongal"
+  },
+  {
+    category: "desserts",
+    name: "Elaneer Payasam",
+    price: 129,
+    description: "A chilled, creamy dessert made with tender coconut and coconut milk.",
+    image: "https://images.pexels.com/photos/27774180/pexels-photo-27774180.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Food photo illustrating elaneer payasam"
+  },
+  {
+    category: "drinks",
+    name: "Madurai Jigarthanda",
+    price: 149,
+    description: "A cool Madurai treat with milk, nannari syrup, badam pisin, and ice cream.",
+    image: "https://images.pexels.com/photos/37469370/pexels-photo-37469370.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Drink photo illustrating Madurai jigarthanda"
+  },
+  {
+    category: "drinks",
+    name: "Chennai Filter Coffee",
+    price: 69,
+    description: "Strong South Indian coffee decoction blended with hot milk and poured frothy.",
+    image: "https://images.pexels.com/photos/38201891/pexels-photo-38201891.png?auto=compress&cs=tinysrgb&w=800",
+    alt: "Drink photo illustrating Chennai filter coffee"
+  },
+  {
+    category: "drinks",
+    name: "Panakam",
+    price: 49,
+    description: "A refreshing traditional drink of jaggery, ginger, cardamom, and lemon.",
+    image: "https://images.pexels.com/photos/39798619/pexels-photo-39798619.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Drink photo illustrating panakam"
+  },
+  {
+    category: "drinks",
+    name: "Sukku Malli Coffee",
+    price: 59,
+    description: "A warming herbal brew of dry ginger, coriander seeds, and palm jaggery.",
+    image: "https://images.pexels.com/photos/5450380/pexels-photo-5450380.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Drink photo illustrating sukku malli coffee"
+  },
+  {
+    category: "drinks",
+    name: "Nannari Sarbath",
+    price: 79,
+    description: "Chilled nannari root syrup with lemon and sparkling or still water.",
+    image: "https://images.pexels.com/photos/37658878/pexels-photo-37658878.jpeg?auto=compress&cs=tinysrgb&w=800",
+    alt: "Drink photo illustrating nannari sarbath"
+  }
+];
+
+const menuPhotoOverrides = window.restaurantMenuPhotoOverrides || {};
+window.restaurantMenuItems = window.restaurantMenuItems.map((item) => {
+  const photo = menuPhotoOverrides[item.name];
+  if (!photo) return item;
+  return {
+    ...item,
+    image: photo.image,
+    imageSource: photo.source,
+    imageCredit: photo.artist,
+    imageLicense: photo.license,
+    alt: `Photo of ${item.name}`
+  };
+});
+
+const supplementaryMenuItems = [
+  ["veg", "Rava Dosa", 129, "A thin, crisp semolina dosa seasoned with cumin, pepper, and green chilli.", "Masala Dosa"],
+  ["veg", "Podi Idli", 109, "Soft idli tossed in fragrant milagai podi and a spoon of ghee.", "Idli Sambar"],
+  ["veg", "Kanchipuram Idli", 119, "Steamed rice cakes seasoned with pepper, cumin, ginger, and curry leaves.", "Idli Sambar"],
+  ["veg", "Mini Idli Sambar", 119, "Bite-size idlis soaked in warm sambar and topped with fresh coriander.", "Idli Sambar"],
+  ["veg", "Plain Dosa", 119, "A golden, crisp rice-and-lentil crepe served with sambar and chutney.", "Masala Dosa"],
+  ["veg", "Paper Roast Dosa", 159, "An extra-thin, oversized dosa roasted until crisp and served with chutneys.", "Masala Dosa"],
+  ["veg", "Onion Rava Dosa", 149, "Crisp semolina dosa topped with onion, green chilli, and curry leaves.", "Onion Uttapam"],
+  ["veg", "Ragi Dosa", 129, "A wholesome finger-millet dosa with onion, cumin, and fresh coriander.", "Masala Dosa"],
+  ["veg", "Adai with Avial", 179, "A protein-rich lentil pancake served with creamy mixed-vegetable avial.", "Onion Uttapam"],
+  ["veg", "Keerai Kootu with Rice", 169, "Spinach and lentils simmered with coconut, served with steamed rice.", "Lemon Rice"],
+  ["veg", "Sambar Sadam", 149, "Rice and lentils cooked together with vegetables and Tamil-style sambar spices.", "Lemon Rice"],
+  ["veg", "Puliyodarai", 129, "Tamarind rice tempered with peanuts, sesame, curry leaves, and dried chillies.", "Lemon Rice"],
+  ["veg", "Coconut Rice", 129, "Fluffy rice tossed with fresh coconut, mustard seeds, cashews, and curry leaves.", "Lemon Rice"],
+  ["veg", "Tomato Rice", 129, "Rice cooked with ripe tomatoes, onion, and a warming South Indian spice blend.", "Lemon Rice"],
+  ["veg", "Vatha Kuzhambu Rice", 159, "Steamed rice served with tangy tamarind gravy and sun-dried vegetables.", "Lemon Rice"],
+  ["veg", "Poondu Kuzhambu", 169, "A bold garlic and tamarind curry served with steamed rice.", "Ghee Pongal"],
+  ["veg", "Vegetable Biryani", 189, "Basmati and seeraga samba rice layered with vegetables and aromatic spices.", "Vegetable Kothu Parotta"],
+  ["veg", "Paruppu Usili", 159, "Crumbled lentils stir-fried with seasonal vegetables and curry leaves.", "Lemon Rice"],
+  ["veg", "Poriyal Meals", 179, "Steamed rice with seasonal vegetable poriyal, sambar, rasam, and appalam.", "Curd Rice"],
+  ["veg", "Kootu Rice", 149, "Rice served with a homestyle vegetable and lentil kootu seasoned with coconut.", "Curd Rice"],
+  ["veg", "Idiyappam with Coconut Milk", 139, "Soft steamed rice noodles served with gently sweetened coconut milk.", "Idli Sambar"],
+
+  ["non-veg", "Chettinad Chicken Pepper Fry", 279, "Chicken roasted with cracked pepper, fennel, curry leaves, and Chettinad spices.", "Chettinad Chicken Curry"],
+  ["non-veg", "Pallipalayam Chicken", 289, "Kongu-style chicken stir-fried with dry red chilli, shallots, and coconut.", "Chicken 65"],
+  ["non-veg", "Kongunadu Chicken Curry", 279, "A rustic chicken curry cooked with roasted spices and fresh coconut.", "Chettinad Chicken Curry"],
+  ["non-veg", "Chicken Kuzhambu", 269, "Tender chicken simmered in a homestyle onion, tomato, and tamarind gravy.", "Chettinad Chicken Curry"],
+  ["non-veg", "Chicken Kothu Parotta", 229, "Shredded parotta chopped on the griddle with chicken, egg, and salna.", "Dindigul Chicken Biryani"],
+  ["non-veg", "Egg Kothu Parotta", 199, "Chopped flaky parotta tossed with egg, onion, spices, and a little salna.", "Madurai Kari Dosa"],
+  ["non-veg", "Madurai Egg Dosa", 189, "A crisp dosa topped with egg, onion, chilli, and a sprinkle of pepper.", "Madurai Kari Dosa"],
+  ["non-veg", "Mutton Kuzhambu", 329, "Slow-cooked mutton in a rich, peppery gravy with curry leaves.", "Mutton Chukka"],
+  ["non-veg", "Mutton Bone Soup", 169, "A warming broth simmered with mutton bones, pepper, ginger, and spices.", "Mutton Chukka"],
+  ["non-veg", "Ambur Chicken Biryani", 279, "Seeraga samba rice and chicken cooked with the mild, aromatic flavours of Ambur.", "Dindigul Chicken Biryani"],
+  ["non-veg", "Thalappakatti Mutton Biryani", 349, "Fragrant seeraga samba rice layered with tender mutton and house spices.", "Ambur Mutton Biryani"],
+  ["non-veg", "Thoothukudi Crab Masala", 349, "Crab cooked in a coastal masala of tomato, chilli, pepper, and curry leaves.", "Prawn Thokku"],
+  ["non-veg", "Prawn Pepper Fry", 329, "Prawns tossed with crushed black pepper, onion, and fresh curry leaves.", "Prawn Thokku"],
+  ["non-veg", "Nethili Fry", 229, "Anchovies coated in chilli and turmeric, then fried until crisp.", "Vanjaram Fish Fry"],
+  ["non-veg", "Ayirai Meen Kuzhambu", 329, "Small river fish simmered gently in a tangy tamarind and chilli gravy.", "Meen Kuzhambu"],
+  ["non-veg", "Vanjaram Fish Curry", 299, "Kingfish steaks cooked in a coastal tomato and tamarind curry.", "Meen Kuzhambu"],
+  ["non-veg", "Madras Fish Fry", 299, "Fish marinated with chilli, ginger, garlic, and lemon, then pan-fried.", "Vanjaram Fish Fry"],
+  ["non-veg", "Nattu Kozhi Kuzhambu", 329, "Country chicken slow-simmered with shallots and warming regional spices.", "Nattu Kozhi Pepper Fry"],
+  ["non-veg", "Chicken Salna with Parotta", 239, "Flaky parotta served with a peppery, coconut-rich chicken salna.", "Chettinad Chicken Curry"],
+  ["non-veg", "Egg Curry", 189, "Boiled eggs simmered in a homestyle onion, tomato, and spice gravy.", "Meen Kuzhambu"],
+  ["non-veg", "Kozhi Varuval", 279, "Chicken pieces dry-roasted with chilli, fennel, black pepper, and curry leaves.", "Chicken 65"],
+
+  ["desserts", "Mysore Pak", 89, "A rich, soft gram-flour sweet made with ghee and sugar.", "Badam Halwa"],
+  ["desserts", "Srivilliputhur Palkova", 119, "Slow-reduced milk sweetened gently for a creamy, caramelised finish.", "Badam Halwa"],
+  ["desserts", "Kadalai Mittai", 69, "Roasted peanuts bound in crisp, golden jaggery syrup.", "Adhirasam"],
+  ["desserts", "Pori Urundai", 59, "Puffed rice shaped into crunchy balls with warm jaggery syrup.", "Adhirasam"],
+  ["desserts", "Ellu Urundai", 69, "Toasted sesame seeds rolled with jaggery into a nutty traditional sweet.", "Adhirasam"],
+  ["desserts", "Thengai Burfi", 79, "Coconut squares cooked with sugar and finished with a touch of cardamom.", "Jangiri"],
+  ["desserts", "Rava Kesari", 89, "Semolina pudding cooked with ghee, sugar, saffron, and cashews.", "Sakkarai Pongal"],
+  ["desserts", "Semiya Payasam", 99, "Vermicelli simmered in milk with cardamom, cashews, and raisins.", "Elaneer Payasam"],
+  ["desserts", "Paal Payasam", 109, "Rice slowly simmered in milk and sweetened with sugar and cardamom.", "Elaneer Payasam"],
+  ["desserts", "Paruppu Payasam", 109, "Lentils simmered with jaggery and coconut milk, topped with cashews.", "Sakkarai Pongal"],
+  ["desserts", "Aval Payasam", 99, "Flattened rice cooked in milk with jaggery, cardamom, and cashews.", "Sakkarai Pongal"],
+  ["desserts", "Sweet Kozhukattai", 89, "Rice-flour dumplings filled with coconut and jaggery.", "Paal Kozhukattai"],
+  ["desserts", "Modagam", 89, "Steamed rice dumplings filled with sweet coconut and jaggery.", "Paal Kozhukattai"],
+  ["desserts", "Sweet Appam", 79, "Soft-centred appam made with rice flour, banana, and jaggery.", "Adhirasam"],
+  ["desserts", "Kandarappam", 89, "A traditional Chettinad rice-and-jaggery sweet, fried until golden.", "Adhirasam"],
+  ["desserts", "Manoharam", 79, "Crisp fried flour pieces coated in a light jaggery syrup.", "Jangiri"],
+  ["desserts", "Nei Appam", 89, "Small rice-flour and jaggery pancakes cooked with ghee.", "Adhirasam"],
+  ["desserts", "Coconut Poli", 99, "Soft flatbread filled with sweetened coconut and cardamom.", "Paal Kozhukattai"],
+  ["desserts", "Paruppu Poli", 99, "Golden flatbread filled with chana dal, jaggery, and cardamom.", "Sakkarai Pongal"],
+  ["desserts", "Boondi Laddu", 79, "Tiny fried gram-flour pearls shaped into a fragrant sweet laddu.", "Jangiri"],
+  ["desserts", "Badusha", 89, "Flaky, layered pastry dipped in a light cardamom sugar syrup.", "Jangiri"],
+  ["desserts", "Therattipal", 119, "Milk reduced slowly with jaggery into a soft, grainy sweet.", "Badam Halwa"],
+  ["desserts", "Elaneer Pudding", 129, "A chilled, creamy pudding made with tender coconut and coconut milk.", "Elaneer Payasam"],
+  ["desserts", "Paasi Paruppu Payasam", 109, "Mung dal cooked with jaggery, coconut milk, and a little ghee.", "Sakkarai Pongal"],
+
+  ["drinks", "Masala Chai", 59, "Strong tea simmered with milk, ginger, cardamom, and warming spices.", "Chennai Filter Coffee"],
+  ["drinks", "Ginger Tea", 49, "Freshly brewed tea with crushed ginger and a splash of milk.", "Sukku Malli Coffee"],
+  ["drinks", "Sukku Tea", 49, "A warming caffeine-free infusion of dry ginger, pepper, and palm jaggery.", "Sukku Malli Coffee"],
+  ["drinks", "Neer Mor", 39, "A light, savoury buttermilk drink with ginger, green chilli, and curry leaves.", "Nannari Sarbath"],
+  ["drinks", "Spiced Buttermilk", 39, "Chilled yogurt drink seasoned with cumin, coriander, and a pinch of salt.", "Nannari Sarbath"],
+  ["drinks", "Tender Coconut Water", 69, "Naturally sweet, chilled tender coconut water served fresh.", "Madurai Jigarthanda"],
+  ["drinks", "Sugarcane Juice", 69, "Freshly pressed sugarcane juice with a squeeze of lime and ginger.", "Nannari Sarbath"],
+  ["drinks", "Rose Milk", 69, "Cold milk blended with fragrant rose syrup and served over ice.", "Madurai Jigarthanda"],
+  ["drinks", "Badam Milk", 79, "Chilled milk blended with almond, saffron, and cardamom.", "Madurai Jigarthanda"],
+  ["drinks", "Fresh Lime Soda", 59, "Sparkling lime drink, served sweet, salted, or half-and-half.", "Nannari Sarbath"],
+  ["drinks", "Nannari Lime Soda", 69, "Nannari root syrup, fresh lime, and sparkling water over ice.", "Nannari Sarbath"],
+  ["drinks", "Rose Sarbath", 59, "A chilled rose-syrup refresher with lemon and cool water.", "Panakam"],
+  ["drinks", "Elumichai Sarbath", 49, "A bright Tamil-style lemon cooler with a hint of salt and sugar.", "Panakam"],
+  ["drinks", "Mosambi Juice", 79, "Freshly squeezed sweet-lime juice, served chilled.", "Nannari Sarbath"],
+  ["drinks", "Watermelon Juice", 69, "Fresh watermelon blended into a light, naturally sweet cooler.", "Nannari Sarbath"],
+  ["drinks", "Pineapple Juice", 79, "Tangy pineapple juice served cold with a little lime.", "Nannari Sarbath"],
+  ["drinks", "Grape Juice", 79, "A chilled juice made from sweet, ripe grapes.", "Nannari Sarbath"],
+  ["drinks", "Mango Lassi", 89, "Ripe mango blended with yogurt for a smooth, creamy drink.", "Madurai Jigarthanda"],
+  ["drinks", "Ragi Malt", 59, "A nourishing finger-millet drink, served warm with milk or water.", "Sukku Malli Coffee"],
+  ["drinks", "Kambu Koozh", 59, "A traditional fermented pearl-millet drink served cool and lightly salted.", "Sukku Malli Coffee"],
+  ["drinks", "Panam Kalkandu Milk", 69, "Warm milk gently sweetened with palm sugar crystals and cardamom.", "Chennai Filter Coffee"],
+  ["drinks", "Cardamom Milk", 69, "Warm or chilled milk infused with fragrant cardamom.", "Madurai Jigarthanda"],
+  ["drinks", "Turmeric Milk", 69, "Comforting warm milk with turmeric, black pepper, and a touch of honey.", "Chennai Filter Coffee"],
+  ["drinks", "Jigarthanda Special", 169, "Madurai-style chilled milk with nannari syrup, badam pisin, and ice cream.", "Madurai Jigarthanda"],
+  ["drinks", "Masala Buttermilk", 45, "Cool buttermilk seasoned with roasted cumin, ginger, and coriander.", "Nannari Sarbath"],
+  ["drinks", "Herbal Kasaayam", 59, "A fragrant herbal infusion with ginger, pepper, tulsi, and palm jaggery.", "Sukku Malli Coffee"],
+
+  ["veg", "Podi Roast Dosa", 149, "Crisp dosa spread with house milagai podi and a little ghee.", "Masala Dosa"],
+  ["veg", "Ghee Roast Dosa", 159, "A paper-thin dosa roasted with ghee until golden and crisp.", "Masala Dosa"],
+  ["veg", "Kanchipuram Masala Dosa", 169, "Spiced potato masala wrapped in a dosa seasoned with pepper and cumin.", "Masala Dosa"],
+  ["veg", "Mushroom Pepper Fry", 189, "Mushrooms tossed with black pepper, onion, and curry leaves.", "Vegetable Kothu Parotta"],
+  ["veg", "Paneer Chettinad", 219, "Paneer simmered in a bold Chettinad masala with roasted coconut.", "Vegetable Kothu Parotta"],
+  ["veg", "Vegetable Chettinad Curry", 199, "Seasonal vegetables cooked in a fragrant roasted-spice and coconut gravy.", "Vegetable Kothu Parotta"],
+  ["veg", "South Indian Vegetable Kurma", 179, "Mixed vegetables in a gently spiced coconut and cashew sauce.", "Vegetable Kothu Parotta"],
+  ["veg", "Banana Leaf Meals", 229, "A traditional rice meal with sambar, rasam, poriyal, kootu, and appalam.", "Curd Rice"],
+  ["veg", "Saiva Meals", 199, "Steamed rice served with vegetarian curries, seasonal sides, and appalam.", "Curd Rice"],
+  ["veg", "Thakkali Sadam", 129, "Tangy tomato rice tempered with mustard seeds, chilli, and curry leaves.", "Lemon Rice"],
+  ["veg", "Milagu Rasam Rice", 139, "Steamed rice with peppery rasam, tomatoes, cumin, and fresh coriander.", "Lemon Rice"],
+  ["veg", "Keerai Masiyal", 159, "Tender greens mashed with lentils, garlic, and a simple spice tempering.", "Lemon Rice"],
+  ["veg", "Arachuvitta Sambar Rice", 149, "Rice and vegetables cooked with freshly ground coconut sambar masala.", "Lemon Rice"],
+  ["veg", "Vendakkai Poriyal", 149, "Okra stir-fried with onion, mustard seeds, and curry leaves.", "Lemon Rice"],
+  ["veg", "Beans Paruppu Usili", 159, "Green beans tossed with steamed, crumbled lentils and coconut.", "Lemon Rice"],
+  ["veg", "Cabbage Kootu", 149, "Cabbage and dal simmered with coconut, cumin, and a mild spice blend.", "Curd Rice"],
+  ["veg", "Vazhaipoo Vadai", 99, "Crisp banana-blossom and lentil fritters with ginger and curry leaves.", "Medu Vada"],
+  ["veg", "Pepper Kuzhambu Rice", 159, "Steamed rice served with a peppery tamarind gravy and roasted spices.", "Lemon Rice"],
+
+  ["non-veg", "Chicken Sukka", 289, "Chicken dry-roasted with coconut, fennel, chilli, and curry leaves.", "Chicken 65"],
+  ["non-veg", "Madras Chicken Roast", 289, "Chicken roasted with tomato, chilli, ginger, and a fragrant spice mix.", "Chettinad Chicken Curry"],
+  ["non-veg", "Chicken Biryani with Egg", 299, "Seeraga samba chicken biryani served with a boiled egg and onion raita.", "Dindigul Chicken Biryani"],
+  ["non-veg", "Egg Biryani", 219, "Fragrant rice layered with boiled eggs, herbs, and warm biryani spices.", "Dindigul Chicken Biryani"],
+  ["non-veg", "Mutton Pepper Masala", 329, "Tender mutton cooked down with crushed pepper, onion, and curry leaves.", "Mutton Chukka"],
+  ["non-veg", "Mutton Kola Urundai", 289, "Madurai-style fried mutton and lentil dumplings seasoned with fennel.", "Mutton Chukka"],
+  ["non-veg", "Mutton Bone Marrow Roast", 349, "Slow-cooked mutton marrow finished with black pepper and toasted spices.", "Mutton Chukka"],
+  ["non-veg", "Mathi Meen Kuzhambu", 269, "Sardines simmered in a tangy tamarind curry with chilli and shallots.", "Meen Kuzhambu"],
+  ["non-veg", "Prawn Kuzhambu", 329, "Prawns simmered in a coastal tamarind gravy with tomato and curry leaves.", "Prawn Thokku"],
+  ["non-veg", "Crab Pepper Masala", 349, "Crab tossed in a punchy black-pepper masala with onion and curry leaves.", "Prawn Thokku"],
+  ["non-veg", "Nattu Kozhi Soup", 179, "A warming country-chicken broth with pepper, ginger, and fresh herbs.", "Nattu Kozhi Pepper Fry"],
+  ["non-veg", "Tamil Omelette", 99, "A fluffy omelette with onion, green chilli, pepper, and curry leaves.", "Madurai Kari Dosa"],
+  ["non-veg", "Madurai Kalakki", 119, "Soft, folded egg cooked with pepper and a spoon of spicy salna.", "Madurai Kari Dosa"],
+  ["non-veg", "Bun Parotta with Chicken Salna", 249, "Soft layered bun parotta served with spicy chicken salna.", "Chettinad Chicken Curry"],
+  ["non-veg", "Madurai Kari Idli", 199, "Chopped idli tossed on the griddle with minced meat, onion, and spices.", "Madurai Kari Dosa"],
+  ["non-veg", "Seeraga Samba Chicken Rice", 279, "A homestyle chicken rice cooked with aromatic seeraga samba and herbs.", "Dindigul Chicken Biryani"],
+  ["non-veg", "Fish Cutlet", 169, "Spiced fish and potato patties crumbed and fried until crisp.", "Vanjaram Fish Fry"],
+  ["non-veg", "Prawn Biryani", 329, "Prawns layered with spiced rice, mint, coriander, and fried onion.", "Prawn Thokku"],
+
+  ["desserts", "Sweet Pidi Kozhukattai", 89, "Steamed rice-flour dumplings sweetened with jaggery and fresh coconut.", "Paal Kozhukattai"],
+  ["desserts", "Jaggery Coconut Ladoo", 79, "Coconut and jaggery rolled into soft, bite-sized ladoos.", "Sakkarai Pongal"],
+  ["desserts", "Mango Kesari", 109, "Semolina kesari cooked with ripe mango, ghee, and cashews.", "Sakkarai Pongal"],
+  ["desserts", "Pineapple Kesari", 99, "A fragrant semolina sweet with pineapple, saffron, and cashews.", "Sakkarai Pongal"],
+  ["desserts", "Carrot Halwa", 119, "Slow-cooked grated carrot with milk, ghee, cardamom, and nuts.", "Badam Halwa"],
+  ["desserts", "Wheat Halwa with Cashews", 129, "Glossy wheat halwa finished with ghee and toasted cashews.", "Tirunelveli Halwa"],
+  ["desserts", "Paasi Paruppu Laddu", 89, "Roasted mung dal and ghee shaped into a gently sweet laddu.", "Sakkarai Pongal"],
+  ["desserts", "Thengai Paal Halwa", 119, "Coconut milk cooked slowly with jaggery into a soft, rich halwa.", "Badam Halwa"],
+  ["desserts", "Coconut Jaggery Payasam", 109, "A warm coconut-milk payasam sweetened with palm jaggery.", "Elaneer Payasam"],
+  ["desserts", "Jackfruit Payasam", 119, "Ripe jackfruit simmered with coconut milk, jaggery, and cardamom.", "Elaneer Payasam"],
+  ["desserts", "Chana Dal Payasam", 109, "Chana dal cooked with jaggery and coconut milk, topped with cashews.", "Sakkarai Pongal"],
+  ["desserts", "Rose Palkova", 129, "Creamy milk palkova lightly scented with rose and cardamom.", "Badam Halwa"],
+  ["desserts", "Paal Bun", 89, "A soft milk bun filled with sweet cream and a little cardamom.", "Paal Kozhukattai"],
+  ["desserts", "Dry Fruit Laddu", 119, "A chewy mix of dates, cashews, almonds, and raisins rolled into a laddu.", "Badam Halwa"],
+  ["desserts", "Rava Laddu", 79, "Semolina and coconut bound with ghee, sugar, and cardamom.", "Jangiri"],
+  ["desserts", "Mini Jangiri", 89, "Small, crisp urad-dal spirals dipped in fragrant sugar syrup.", "Jangiri"],
+  ["desserts", "Kumbakonam Coffee Kulfi", 119, "Creamy kulfi infused with the deep flavour of South Indian filter coffee.", "Elaneer Payasam"],
+
+  ["drinks", "Lemon Ginger Tea", 49, "Fresh lemon and ginger steeped in a light, soothing hot tea.", "Sukku Malli Coffee"],
+  ["drinks", "Tulsi Herbal Tea", 49, "A caffeine-free tulsi infusion with ginger and a touch of honey.", "Sukku Malli Coffee"],
+  ["drinks", "Palm Sugar Filter Coffee", 79, "Frothy Chennai filter coffee sweetened with natural palm sugar.", "Chennai Filter Coffee"],
+  ["drinks", "Cardamom Tea", 49, "Freshly brewed tea gently spiced with green cardamom.", "Chennai Filter Coffee"],
+  ["drinks", "Cold Coffee", 99, "Chilled coffee blended with milk and a light foam.", "Chennai Filter Coffee"],
+  ["drinks", "Chocolate Milkshake", 109, "Cold milk blended with cocoa and topped with a creamy froth.", "Madurai Jigarthanda"],
+  ["drinks", "Banana Milkshake", 99, "Ripe banana blended with chilled milk for a smooth, filling shake.", "Madurai Jigarthanda"],
+  ["drinks", "Pineapple Mint Cooler", 89, "Pineapple juice shaken with fresh mint, lime, and ice.", "Nannari Sarbath"],
+  ["drinks", "Guava Juice", 79, "Fresh guava blended into a chilled, lightly tangy juice.", "Nannari Sarbath"],
+  ["drinks", "Pomegranate Juice", 99, "Fresh pomegranate juice served cold with no added colour.", "Nannari Sarbath"],
+  ["drinks", "Iced Tea", 79, "Black tea chilled with lemon and a little sweetness.", "Panakam"],
+  ["drinks", "Cucumber Mint Cooler", 79, "Cucumber, mint, and lime blended into a crisp summer cooler.", "Nannari Sarbath"],
+  ["drinks", "Amla Juice", 69, "A tangy gooseberry drink balanced with lime and a little honey.", "Panakam"],
+  ["drinks", "Palm Sugar Lemonade", 59, "Fresh lemon water sweetened with unrefined palm sugar.", "Panakam"],
+  ["drinks", "Kulukki Sarbath", 79, "A shaken lemon cooler with basil seeds, mint, and a hint of spice.", "Nannari Sarbath"],
+  ["drinks", "Badam Pisin Milk", 89, "Chilled milk with soaked badam pisin, rose syrup, and nuts.", "Madurai Jigarthanda"],
+  ["drinks", "Spiced Nannari Cooler", 69, "Nannari syrup mixed with lime, ginger, and chilled water.", "Nannari Sarbath"]
+];
+
+const remainingMenuSlots = { veg: 10, "non-veg": 10, desserts: 10, drinks: 10 };
+window.restaurantMenuItems.forEach((item) => {
+  if (remainingMenuSlots[item.category] > 0) remainingMenuSlots[item.category]--;
+});
+const visibleSupplementaryMenuItems = supplementaryMenuItems.filter(([category]) => {
+  if (remainingMenuSlots[category] <= 0) return false;
+  remainingMenuSlots[category]--;
+  return true;
+});
+
+const menuPhotosByName = new Map(window.restaurantMenuItems.map((item) => [item.name, item.image]));
+const photoUsageCounts = new Map();
+const menuPhotosByCategory = new Map();
+window.restaurantMenuItems.forEach((item) => {
+  photoUsageCounts.set(item.image, (photoUsageCounts.get(item.image) || 0) + 1);
+  if (!menuPhotosByCategory.has(item.category)) menuPhotosByCategory.set(item.category, []);
+  menuPhotosByCategory.get(item.category).push(item.image);
+});
+
+window.restaurantMenuItems.push(...visibleSupplementaryMenuItems.map(([category, name, price, description, photoName]) => {
+  const photo = menuPhotoOverrides[name];
+  let image = photo ? photo.image : menuPhotosByName.get(photoName);
+  if (!image) throw new Error(`Missing menu photo reference: ${photoName}`);
+
+  if (!photo) {
+    const categoryPhotos = menuPhotosByCategory.get(category) || [];
+    const leastUsedCount = Math.min(...categoryPhotos.map((candidate) => photoUsageCounts.get(candidate) || 0));
+    if ((photoUsageCounts.get(image) || 0) > leastUsedCount + 1) {
+      image = categoryPhotos.find((candidate) => (photoUsageCounts.get(candidate) || 0) === leastUsedCount);
+    }
+  }
+  photoUsageCounts.set(image, (photoUsageCounts.get(image) || 0) + 1);
+
+  const photoType = category === "drinks" ? "drink" : category === "desserts" ? "dessert" : "dish";
+  return {
+    category,
+    name,
+    price,
+    description,
+    image,
+    ...(photo ? {
+      imageSource: photo.source,
+      imageCredit: photo.artist,
+      imageLicense: photo.license
+    } : {}),
+    alt: photo ? `Photo of ${name}` : `Illustrative ${photoType} photo for ${name.toLowerCase()}`
+  };
+}));
+
+"use strict";
+
+const menuDataAvailable = Array.isArray(window.restaurantMenuItems);
+const menuItems = menuDataAvailable ? window.restaurantMenuItems : [];
+
+function createMenuCard(item) {
+  if (!item.name || !item.description || !item.image || !Number.isSafeInteger(item.price) || item.price < 1) {
+    throw new Error("A menu item is missing required content.");
+  }
+
+  const card = document.createElement("article");
+  card.className = "menu-card";
+  card.dataset.category = item.category;
+
+  const imageWrap = document.createElement("div");
+  imageWrap.className = "card-image-wrap";
+  const image = document.createElement("img");
+  image.src = item.image;
+  image.alt = item.alt;
+  image.loading = "lazy";
+  imageWrap.append(image);
+
+  const categoryTag = document.createElement("span");
+  categoryTag.className = "category-tag";
+  if (item.category === "veg" || item.category === "non-veg") {
+    const marker = document.createElement("span");
+    marker.className = item.category === "veg" ? "veg-mark" : "nonveg-mark";
+    marker.setAttribute("aria-hidden", "true");
+    categoryTag.append(marker, document.createTextNode(item.category === "veg" ? " Veg" : " Non-Veg"));
+  } else {
+    if (item.category === "desserts") categoryTag.classList.add("dessert-tag");
+    categoryTag.textContent = item.category === "desserts" ? "Dessert" : "Drink";
+  }
+  imageWrap.append(categoryTag);
+
+  const content = document.createElement("div");
+  content.className = "card-content";
+  const titleRow = document.createElement("div");
+  titleRow.className = "card-title-row";
+  const title = document.createElement("h3");
+  title.textContent = item.name;
+  const price = document.createElement("span");
+  price.className = "price";
+  price.textContent = formatCurrency(item.price);
+  titleRow.append(title, price);
+
+  const description = document.createElement("p");
+  description.textContent = item.description;
+  const addButton = document.createElement("button");
+  addButton.className = "add-button";
+  addButton.type = "button";
+  addButton.dataset.item = item.name;
+  const icon = document.createElement("span");
+  icon.setAttribute("aria-hidden", "true");
+  icon.textContent = "+";
+  addButton.append(icon, document.createTextNode(" Add to cart"));
+  if (item.imageSource && item.imageCredit && item.imageLicense) {
+    const credit = document.createElement("a");
+    credit.className = "photo-credit";
+    credit.href = item.imageSource;
+    credit.target = "_blank";
+    credit.rel = "noopener noreferrer";
+    credit.textContent = `Photo: ${item.imageCredit} · ${item.imageLicense}`;
+    credit.title = "View the original photo and its license";
+    credit.addEventListener("click", (event) => event.stopPropagation());
+    imageWrap.append(credit);
+  }
+  content.append(titleRow, description, addButton);
+  card.append(imageWrap, content);
+  return card;
+}
+
+const menuGrid = document.querySelector(".menu-grid");
+if (menuGrid) {
+  const pageCategory = document.body.dataset.menuCategory;
+  const newCards = document.createDocumentFragment();
+  menuItems
+    .filter((item) => !pageCategory || item.category === pageCategory)
+    .forEach((item) => newCards.append(createMenuCard(item)));
+  menuGrid.append(newCards);
+}
+
+const filterButtons = document.querySelectorAll(".filter-button");
+const menuCards = document.querySelectorAll(".menu-card");
+const menuSearch = document.querySelector("#menu-search");
+const menuEmpty = document.querySelector("#menu-empty");
+const cartCount = document.querySelector(".cart-count");
+const cartLink = document.querySelector(".cart-link");
+const cartFeedback = document.querySelector("#cart-feedback");
+const cartItemsContainer = document.querySelector("#cart-items");
+const cartEmpty = document.querySelector("#cart-empty");
+const cartSubtotal = document.querySelector("#cart-subtotal");
+const checkoutForm = document.querySelector("#checkout-form");
+const cartMessage = document.querySelector("#cart-message") || cartFeedback;
+if (!menuDataAvailable) {
+  console.error("The additional menu items could not be loaded.");
+  showCartMessage("Some menu items could not load. Please reload the page.", true);
+}
+const navToggle = document.querySelector(".nav-toggle");
+const primaryNavigation = document.querySelector("#primary-navigation");
+const contactForm = document.querySelector("#contact-form");
+const formFeedback = document.querySelector("#form-feedback");
+const feedbackForm = document.querySelector("#feedback-form");
+const feedbackMessage = document.querySelector("#feedback-message");
+const feedbackOrderStatus = document.querySelector("#feedback-order-status");
+const feedbackOrderDetails = document.querySelector("#feedback-order-details");
+const trackingForm = document.querySelector("#tracking-form");
+const trackingOrderInput = document.querySelector("#tracking-order-id");
+const trackingMessage = document.querySelector("#tracking-message");
+const trackingResult = document.querySelector("#tracking-result");
+const trackingOrderNumber = document.querySelector("#tracking-order-number");
+let activeMenuCategory = document.body.dataset.menuCategory || "all";
+const cartStorageKey = "saffron-and-stone-cart";
+const demoOrderStorageKey = "saffron-and-stone-demo-order";
+const feedbackStorageKey = "saffron-and-stone-feedback";
+let pendingCartAdd = null;
+
+function createDishDetailsDialog() {
+  const dialog = document.createElement("dialog");
+  dialog.className = "dish-dialog";
+  dialog.setAttribute("aria-labelledby", "dish-dialog-title");
+
+  const closeButton = document.createElement("button");
+  closeButton.className = "dish-dialog-close";
+  closeButton.type = "button";
+  closeButton.setAttribute("aria-label", "Close dish details");
+  closeButton.textContent = "×";
+
+  const image = document.createElement("img");
+  image.className = "dish-dialog-image";
+
+  const content = document.createElement("div");
+  content.className = "dish-dialog-content";
+  const category = document.createElement("span");
+  category.className = "dish-dialog-category";
+  const title = document.createElement("h2");
+  title.className = "dish-dialog-title";
+  title.id = "dish-dialog-title";
+  const price = document.createElement("p");
+  price.className = "dish-dialog-price";
+  const descriptionHeading = document.createElement("h3");
+  descriptionHeading.className = "dish-dialog-description-heading";
+  descriptionHeading.textContent = "About this dish";
+  const description = document.createElement("p");
+  description.className = "dish-dialog-description";
+  content.append(category, title, price, descriptionHeading, description);
+  dialog.append(closeButton, image, content);
+  document.body.append(dialog);
+
+  closeButton.addEventListener("click", () => dialog.close());
+  dialog.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      event.preventDefault();
+      dialog.close();
+    }
+  });
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+
+  return { dialog, image, category, title, price, description };
+}
+
+function openDishDetails(card, details) {
+  const image = card.querySelector(".card-image-wrap img");
+  details.image.src = image.src;
+  details.image.alt = image.alt;
+  details.category.textContent = card.querySelector(".category-tag").textContent.trim();
+  details.title.textContent = card.querySelector(".card-title-row h3").textContent.trim();
+  details.price.textContent = card.querySelector(".price").textContent.trim();
+  details.description.textContent = card.querySelector(".card-content > p").textContent.trim();
+  details.dialog.showModal();
+}
+
+if (menuCards.length > 0) {
+  const dishDetails = createDishDetailsDialog();
+  menuCards.forEach((card) => {
+    const imageWrap = card.querySelector(".card-image-wrap");
+    const image = imageWrap.querySelector("img");
+    const title = card.querySelector(".card-title-row h3").textContent.trim();
+    const imageButton = document.createElement("button");
+    imageButton.className = "dish-image-button";
+    imageButton.type = "button";
+    imageButton.setAttribute("aria-label", `Learn about ${title}`);
+    const hint = document.createElement("span");
+    hint.className = "dish-image-hint";
+    hint.textContent = "Tap to learn about this dish";
+    imageWrap.insertBefore(imageButton, image);
+    imageButton.append(image, hint);
+
+    imageButton.addEventListener("click", () => openDishDetails(card, dishDetails));
+    card.addEventListener("click", (event) => {
+      if (!(event.target instanceof Element) || event.target.closest("button, a, .menu-quantity-controls")) return;
+      openDishDetails(card, dishDetails);
+    });
+  });
+}
+
+function showCartMessage(message, isError) {
+  if (!cartMessage) return;
+  cartMessage.textContent = message;
+  cartMessage.classList.toggle("is-error", Boolean(isError));
+}
+
+function isValidCartItem(item) {
+  return item &&
+    typeof item.name === "string" &&
+    item.name.trim().length > 0 &&
+    item.name.length <= 100 &&
+    Number.isSafeInteger(item.price) &&
+    item.price > 0 &&
+    Number.isInteger(item.quantity) &&
+    item.quantity > 0 &&
+    item.quantity <= 99;
+}
+
+function loadCart() {
+  let savedCart;
+  try {
+    savedCart = window.localStorage.getItem(cartStorageKey);
+  } catch (error) {
+    console.error("Could not read the saved cart.", error);
+    showCartMessage("Cart storage is unavailable in this browser.", true);
+    return [];
+  }
+
+  if (!savedCart) return [];
+
+  let parsedCart;
+  try {
+    parsedCart = JSON.parse(savedCart);
+  } catch (error) {
+    console.error("The saved cart contains invalid data.", error);
+    showCartMessage("The saved cart could not be read. Start a new cart.", true);
+    return [];
+  }
+
+  if (!Array.isArray(parsedCart)) {
+    console.error("The saved cart is not a list.");
+    showCartMessage("The saved cart could not be read. Start a new cart.", true);
+    return [];
+  }
+
+  const validItems = parsedCart.filter(isValidCartItem);
+  if (validItems.length !== parsedCart.length) {
+    console.error("Some invalid saved cart items were ignored.");
+    showCartMessage("Some saved cart items were invalid and have been skipped.", true);
+  }
+  return validItems;
+}
+
+let cart = loadCart();
+
+function saveCart() {
+  try {
+    window.localStorage.setItem(cartStorageKey, JSON.stringify(cart));
+    return true;
+  } catch (error) {
+    console.error("Could not save the cart.", error);
+    showCartMessage("Your cart could not be saved in this browser.", true);
+    return false;
+  }
+}
+
+function formatCurrency(amount) {
+  return new Intl.NumberFormat("en-IN", {
+    style: "currency",
+    currency: "INR",
+    maximumFractionDigits: 0
+  }).format(amount);
+}
+
+function readDemoOrder() {
+  const savedOrder = window.sessionStorage.getItem(demoOrderStorageKey);
+  if (!savedOrder) return null;
+
+  const order = JSON.parse(savedOrder);
+  const paymentMethods = ["UPI (demo)", "Card (demo)", "Cash on pickup (demo)"];
+  if (
+    !order ||
+    order.version !== 1 ||
+    typeof order.orderId !== "string" ||
+    !/^SS-[A-Z0-9]+-[A-Z0-9]{4}$/.test(order.orderId) ||
+    !Number.isSafeInteger(order.itemCount) ||
+    order.itemCount < 1 ||
+    !Number.isSafeInteger(order.subtotal) ||
+    order.subtotal < 0 ||
+    !paymentMethods.includes(order.paymentMethod)
+  ) {
+    throw new Error("The saved demo order has an invalid format.");
+  }
+  return order;
+}
+
+function displayFeedbackOrder() {
+  if (!feedbackOrderStatus) return;
+
+  const itemCount = document.querySelector("#feedback-item-count");
+  const orderNumber = document.querySelector("#feedback-order-number");
+  const subtotal = document.querySelector("#feedback-subtotal");
+  const paymentMethod = document.querySelector("#feedback-payment-method");
+  try {
+    const order = readDemoOrder();
+    if (!order) {
+      feedbackOrderStatus.textContent = "No recent demo order was found in this browser. You can still leave feedback.";
+      return;
+    }
+
+    orderNumber.textContent = order.orderId;
+    itemCount.textContent = `${order.itemCount} ${order.itemCount === 1 ? "item" : "items"}`;
+    subtotal.textContent = formatCurrency(order.subtotal);
+    paymentMethod.textContent = order.paymentMethod;
+    feedbackOrderDetails.hidden = false;
+    feedbackOrderStatus.textContent = "Your demo order is complete. No payment was processed.";
+  } catch (error) {
+    console.error("Could not load the demo order details.", error);
+    feedbackOrderStatus.textContent = "Your demo checkout is complete, but its details are unavailable. No payment was processed. You can still leave feedback.";
+  }
+}
+
+function displayTrackingOrder(order) {
+  trackingOrderNumber.textContent = order.orderId;
+  trackingResult.hidden = false;
+  trackingMessage.classList.remove("is-error");
+  trackingMessage.textContent = "Demo status only. This timeline does not update in real time.";
+}
+
+function findTrackingOrder(orderId) {
+  const normalizedOrderId = orderId.trim().toUpperCase();
+  if (!normalizedOrderId) {
+    trackingResult.hidden = true;
+    trackingMessage.textContent = "Enter your demo order ID to track it.";
+    trackingMessage.classList.add("is-error");
+    return;
+  }
+
+  try {
+    const order = readDemoOrder();
+    if (!order || normalizedOrderId !== order.orderId) {
+      trackingResult.hidden = true;
+      trackingMessage.textContent = "No matching demo order was found in this browser session.";
+      trackingMessage.classList.add("is-error");
+      return;
+    }
+
+    displayTrackingOrder(order);
+  } catch (error) {
+    console.error("Could not read the demo order for tracking.", error);
+    trackingResult.hidden = true;
+    trackingMessage.textContent = "Demo tracking details are unavailable in this browser session.";
+    trackingMessage.classList.add("is-error");
+  }
+}
+
+function cartItemCount() {
+  return cart.reduce((total, item) => total + item.quantity, 0);
+}
+
+function decreaseCartItem(itemName) {
+  const item = cart.find((cartItem) => cartItem.name === itemName);
+  if (!item) return;
+
+  item.quantity -= 1;
+  cart = cart.filter((cartItem) => cartItem.quantity > 0);
+  if (saveCart()) {
+    showCartMessage(item.quantity === 0 ? `${itemName} removed from your cart.` : `${itemName} quantity decreased.`);
+  }
+  updateCart();
+}
+
+function createMenuQuantityControls(button) {
+  const existingControls = button.closest(".menu-quantity-controls");
+  if (existingControls) return existingControls;
+
+  const controls = document.createElement("div");
+  controls.className = "menu-quantity-controls";
+  const decrease = document.createElement("button");
+  decrease.className = "quantity-adjust";
+  decrease.type = "button";
+  decrease.dataset.item = button.dataset.item;
+  decrease.setAttribute("aria-label", `Remove one ${button.dataset.item} from cart`);
+  decrease.textContent = "−";
+  decrease.addEventListener("click", () => decreaseCartItem(button.dataset.item));
+
+  const status = document.createElement("span");
+  status.className = "menu-quantity-status";
+
+  button.parentElement.insertBefore(controls, button);
+  controls.append(decrease, status, button);
+  return controls;
+}
+
+function updateCart() {
+  document.querySelectorAll(".add-button").forEach((button) => {
+    const item = cart.find((cartItem) => cartItem.name === button.dataset.item);
+    const controls = createMenuQuantityControls(button);
+    const icon = button.querySelector("span");
+    const decrease = controls.querySelector(".quantity-adjust");
+    const status = controls.querySelector(".menu-quantity-status");
+
+    decrease.disabled = !item;
+    status.textContent = item ? `${item.quantity} in cart` : "Not added";
+    status.classList.toggle("is-added", Boolean(item));
+    button.classList.toggle("is-added", Boolean(item));
+    button.setAttribute(
+      "aria-label",
+      item
+        ? `Add another ${item.name} to cart. ${item.quantity} already in cart.`
+        : `Add ${button.dataset.item} to cart.`
+    );
+    icon.textContent = "+";
+    button.lastChild.textContent = item ? " Add more" : " Add to cart";
+  });
+
+  const count = cartItemCount();
+  if (cartCount) cartCount.textContent = String(count);
+  if (cartLink) cartLink.setAttribute("aria-label", `Cart, ${count} ${count === 1 ? "item" : "items"}`);
+
+  if (!cartItemsContainer) return;
+
+  cartItemsContainer.replaceChildren();
+  cart.forEach((item) => {
+    const row = document.createElement("li");
+    row.className = "cart-item";
+
+    const info = document.createElement("div");
+    info.className = "cart-item-info";
+    const name = document.createElement("h4");
+    name.textContent = item.name;
+    const unitPrice = document.createElement("p");
+    unitPrice.textContent = `${formatCurrency(item.price)} each`;
+    info.append(name, unitPrice);
+
+    const controls = document.createElement("div");
+    controls.className = "cart-item-controls";
+    const decrease = document.createElement("button");
+    decrease.type = "button";
+    decrease.dataset.cartAction = "decrease";
+    decrease.dataset.item = item.name;
+    decrease.setAttribute("aria-label", `Remove one ${item.name}`);
+    decrease.textContent = "−";
+    const quantity = document.createElement("span");
+    quantity.className = "cart-item-quantity";
+    quantity.textContent = String(item.quantity);
+    const increase = document.createElement("button");
+    increase.type = "button";
+    increase.dataset.cartAction = "increase";
+    increase.dataset.item = item.name;
+    increase.setAttribute("aria-label", `Add one ${item.name}`);
+    increase.textContent = "+";
+    controls.append(decrease, quantity, increase);
+
+    const total = document.createElement("span");
+    total.className = "cart-item-total";
+    total.textContent = formatCurrency(item.price * item.quantity);
+    row.append(info, controls, total);
+    cartItemsContainer.append(row);
+  });
+
+  if (cartEmpty) cartEmpty.hidden = cart.length > 0;
+  if (checkoutForm) checkoutForm.hidden = cart.length === 0;
+  if (cartSubtotal) {
+    cartSubtotal.textContent = formatCurrency(cart.reduce((total, item) => total + item.price * item.quantity, 0));
+  }
+}
+
+updateCart();
+displayFeedbackOrder();
+
+function applyMenuFilters() {
+  const query = menuSearch ? menuSearch.value.trim().toLowerCase() : "";
+  let visibleCount = 0;
+  menuCards.forEach((card) => {
+    const name = card.querySelector(".card-title-row h3").textContent.toLowerCase();
+    const description = card.querySelector(".card-content > p").textContent.toLowerCase();
+    const matchesCategory = activeMenuCategory === "all" || card.dataset.category === activeMenuCategory;
+    const matchesQuery = !query || name.includes(query) || description.includes(query);
+    card.hidden = !matchesCategory || !matchesQuery;
+    if (!card.hidden) visibleCount += 1;
+  });
+  if (menuEmpty) menuEmpty.hidden = visibleCount > 0;
+}
+
+filterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    activeMenuCategory = button.dataset.filter;
+    filterButtons.forEach((filter) => {
+      const selected = filter === button;
+      filter.classList.toggle("is-active", selected);
+      filter.setAttribute("aria-pressed", String(selected));
+    });
+    applyMenuFilters();
+  });
+});
+
+if (menuSearch) menuSearch.addEventListener("input", applyMenuFilters);
+applyMenuFilters();
+
+document.querySelectorAll(".add-button").forEach((button) => {
+  button.addEventListener("click", async () => {
+    try {
+      const response = await fetch("/api/auth/status", { credentials: "same-origin", cache: "no-store" });
+      if (!response.ok) throw new Error(`Could not verify sign-in status (${response.status}).`);
+      const status = await response.json();
+      if (!status.authenticated) {
+        if (!accountDialog) {
+          showCartMessage("Please sign in before adding items to your cart.", true);
+          return;
+        }
+        pendingCartAdd = button;
+        const message = accountDialog.querySelector(".account-form-message");
+        message.textContent = "Please sign in to add items to your cart.";
+        if (!accountDialog.open) accountDialog.showModal();
+        return;
+      }
+
+      addMenuItemToCart(button);
+    } catch (error) {
+      console.error("Could not verify sign-in before adding to cart.", error);
+      showCartMessage("We could not verify your sign-in. Please try again.", true);
+    }
+  });
+});
+
+function addMenuItemToCart(button) {
+  const card = button.closest(".menu-card");
+  const itemName = button.dataset.item;
+  const priceText = card.querySelector(".price").textContent;
+  const price = Number(priceText.replace(/[^\d]/g, ""));
+  if (!Number.isSafeInteger(price) || price < 1) {
+    console.error(`Invalid menu price for ${itemName}.`);
+    showCartMessage("This item has an invalid price and could not be added.", true);
+    return;
+  }
+
+  const existingItem = cart.find((item) => item.name === itemName);
+  if (existingItem) {
+    if (existingItem.quantity >= 99) {
+      showCartMessage("You can add up to 99 of each item.", true);
+      return;
+    }
+    existingItem.quantity += 1;
+  } else {
+    cart.push({ name: itemName, price, quantity: 1 });
+  }
+
+  if (saveCart()) showCartMessage(`${itemName} added to your cart.`);
+  updateCart();
+}
+
+if (cartItemsContainer) {
+  cartItemsContainer.addEventListener("click", (event) => {
+    if (!(event.target instanceof Element)) return;
+    const button = event.target.closest("button[data-cart-action]");
+    if (!button) return;
+
+    const item = cart.find((cartItem) => cartItem.name === button.dataset.item);
+    if (!item) {
+      showCartMessage("That item is no longer in your cart. Refresh the page and try again.", true);
+      return;
+    }
+
+    if (button.dataset.cartAction === "increase") {
+      if (item.quantity >= 99) {
+        showCartMessage("You can add up to 99 of each item.", true);
+        return;
+      }
+      item.quantity += 1;
+    } else if (button.dataset.cartAction === "decrease") {
+      item.quantity -= 1;
+      if (item.quantity === 0) cart = cart.filter((cartItem) => cartItem !== item);
+    } else {
+      return;
+    }
+
+    if (saveCart()) showCartMessage("");
+    updateCart();
+  });
+}
+
+if (checkoutForm) {
+  checkoutForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (cart.length === 0) {
+      showCartMessage("Add an item before placing an order.", true);
+      return;
+    }
+
+    const total = cart.reduce((amount, item) => amount + item.price * item.quantity, 0);
+    const count = cartItemCount();
+    const method = new FormData(checkoutForm).get("payment_method");
+    if (typeof method !== "string") {
+      showCartMessage("Choose a payment method before placing your order.", true);
+      return;
+    }
+    const randomSuffix = Math.floor(Math.random() * (36 ** 4)).toString(36).padStart(4, "0").toUpperCase();
+    const orderId = `SS-${Date.now().toString(36).toUpperCase()}-${randomSuffix}`;
+    const previousCart = cart;
+    cart = [];
+    if (!saveCart()) {
+      cart = previousCart;
+      updateCart();
+      return;
+    }
+
+    checkoutForm.reset();
+    updateCart();
+    try {
+      window.sessionStorage.setItem(demoOrderStorageKey, JSON.stringify({
+        version: 1,
+        orderId,
+        itemCount: count,
+        subtotal: total,
+        paymentMethod: method
+      }));
+    } catch (error) {
+      console.error("Could not save the demo order details.", error);
+    }
+    window.location.href = "tracking.html";
+  });
+}
+
+if (feedbackForm) {
+  feedbackForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const formData = new FormData(feedbackForm);
+    const rating = Number(formData.get("rating"));
+    if (!Number.isInteger(rating) || rating < 1 || rating > 5) {
+      feedbackMessage.textContent = "Please choose a star rating before sending your feedback.";
+      feedbackMessage.classList.add("is-error");
+      feedbackForm.elements.rating[0].focus();
+      return;
+    }
+
+    let savedFeedback;
+    try {
+      const previousFeedback = window.localStorage.getItem(feedbackStorageKey);
+      savedFeedback = previousFeedback ? JSON.parse(previousFeedback) : [];
+      if (!Array.isArray(savedFeedback)) {
+        throw new Error("Saved feedback is not a list.");
+      }
+      savedFeedback.push({
+        rating,
+        comments: String(formData.get("comments") || "").trim(),
+        submittedAt: new Date().toISOString()
+      });
+      window.localStorage.setItem(feedbackStorageKey, JSON.stringify(savedFeedback));
+    } catch (error) {
+      console.error("Could not save feedback in this browser.", error);
+      feedbackMessage.textContent = "Your feedback could not be saved in this browser. Please try again.";
+      feedbackMessage.classList.add("is-error");
+      return;
+    }
+
+    feedbackForm.reset();
+    feedbackForm.hidden = true;
+    feedbackMessage.classList.remove("is-error");
+    feedbackMessage.textContent = "Thank you! Your feedback was saved on this device only; it was not sent to the restaurant.";
+  });
+}
+
+if (trackingForm) {
+  try {
+    const order = readDemoOrder();
+    if (order) {
+      trackingOrderInput.value = order.orderId;
+      displayTrackingOrder(order);
+    }
+  } catch (error) {
+    console.error("Could not load the demo tracking details.", error);
+    trackingMessage.textContent = "Demo tracking details are unavailable in this browser session.";
+    trackingMessage.classList.add("is-error");
+  }
+
+  trackingForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    findTrackingOrder(trackingOrderInput.value);
+  });
+}
+
+function closeNavigation() {
+  navToggle.setAttribute("aria-expanded", "false");
+  navToggle.setAttribute("aria-label", "Open navigation");
+  primaryNavigation.classList.remove("is-open");
+}
+
+navToggle.addEventListener("click", () => {
+  const isExpanded = navToggle.getAttribute("aria-expanded") === "true";
+  navToggle.setAttribute("aria-expanded", String(!isExpanded));
+  navToggle.setAttribute("aria-label", isExpanded ? "Open navigation" : "Close navigation");
+  primaryNavigation.classList.toggle("is-open", !isExpanded);
+});
+
+primaryNavigation.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", closeNavigation);
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && navToggle.getAttribute("aria-expanded") === "true") {
+    closeNavigation();
+    navToggle.focus();
+  }
+});
+
+const validationRules = {
+  name: (value) => value.trim() ? "" : "Please enter your name.",
+  email: (value, input) => {
+    if (!value.trim()) return "Please enter your email address.";
+    return input.validity.valid ? "" : "Please enter a valid email address.";
+  },
+  message: (value) => value.trim() ? "" : "Please add a message."
+};
+
+function showFieldError(input, message) {
+  const error = document.querySelector(`#${input.id}-error`);
+  error.textContent = message;
+  input.setAttribute("aria-invalid", message ? "true" : "false");
+}
+
+if (contactForm) {
+  Object.keys(validationRules).forEach((fieldName) => {
+    const input = contactForm.elements[fieldName];
+    input.addEventListener("blur", () => {
+      showFieldError(input, validationRules[fieldName](input.value, input));
+    });
+    input.addEventListener("input", () => {
+      if (input.getAttribute("aria-invalid") === "true") {
+        showFieldError(input, validationRules[fieldName](input.value, input));
+      }
+    });
+  });
+
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    formFeedback.textContent = "";
+    formFeedback.classList.remove("is-error");
+
+    let firstInvalidField = null;
+    Object.keys(validationRules).forEach((fieldName) => {
+      const input = contactForm.elements[fieldName];
+      const error = validationRules[fieldName](input.value, input);
+      showFieldError(input, error);
+      if (error && !firstInvalidField) firstInvalidField = input;
+    });
+
+    if (firstInvalidField) {
+      formFeedback.textContent = "Please check the highlighted fields and try again.";
+      formFeedback.classList.add("is-error");
+      firstInvalidField.focus();
+      return;
+    }
+
+    contactForm.reset();
+    formFeedback.textContent = "Thanks! Your message passed validation. This demo doesn't send messages yet.";
+    Object.keys(validationRules).forEach((fieldName) => {
+      showFieldError(contactForm.elements[fieldName], "");
+    });
+  });
+}
+
+const signInLink = document.querySelector("#signin-link");
+const authStatus = document.querySelector("#auth-status");
+const authName = document.querySelector("#auth-name");
+const authMessage = document.querySelector("#auth-message");
+const signOutButton = document.querySelector("#signout-button");
+const demoAuthStorageKey = "saffron-and-stone-demo-auth";
+
+function readDemoAuth() {
+  try {
+    return JSON.parse(window.localStorage.getItem(demoAuthStorageKey) || "null");
+  } catch {
+    return null;
+  }
+}
+
+function saveDemoAuth(user) {
+  window.localStorage.setItem(demoAuthStorageKey, JSON.stringify(user));
+}
+
+function clearDemoAuth() {
+  window.localStorage.removeItem(demoAuthStorageKey);
+}
+
+function showAuthMessage(message) {
+  if (!authMessage) return;
+  authMessage.textContent = message;
+  authMessage.hidden = false;
+}
+
+async function updateAuthStatus() {
+  if (!signInLink || !authStatus || !authName) return;
+
+  try {
+    const response = await fetch("/api/auth/status", { credentials: "same-origin", cache: "no-store" });
+    if (window.location.protocol === "file:") throw new Error("Server API unavailable.");
+    if (!response.ok) throw new Error(`Could not check sign-in status (${response.status}).`);
+    const status = await response.json();
+    signInLink.disabled = false;
+    signInLink.textContent = "Sign in";
+
+    if (status.authenticated && status.user) {
+      authName.textContent = status.user.name || status.user.email || "Signed-in user";
+      authStatus.hidden = false;
+      signInLink.hidden = true;
+    } else {
+      authStatus.hidden = true;
+      signInLink.hidden = false;
+    }
+
+    if (authMessage && !authParams.get("signin")) authMessage.hidden = true;
+    return status.authenticated ? status.user : null;
+  } catch (error) {
+    const demoUser = readDemoAuth();
+    if (demoUser) {
+      authName.textContent = demoUser.name || demoUser.email || "Signed-in user";
+      authStatus.hidden = false;
+      signInLink.hidden = true;
+      return demoUser;
+    }
+    authStatus.hidden = true;
+    signInLink.hidden = false;
+    return null;
+  }
+}
+
+function createAccountDialog() {
+  const dialog = document.createElement("dialog");
+  dialog.className = "account-dialog";
+  dialog.setAttribute("aria-labelledby", "account-dialog-title");
+
+  dialog.innerHTML = `
+    <button class="account-dialog-close" type="button" aria-label="Close sign-in">×</button>
+    <div class="account-dialog-heading">
+      <p class="eyebrow"><span class="eyebrow-line"></span> Account</p>
+      <h2 id="account-dialog-title">Sign in.</h2>
+    </div>
+    <div class="account-mode" role="group" aria-label="Choose account action">
+      <button type="button" class="account-mode-button is-active" data-mode="login" aria-pressed="true">Sign in</button>
+      <button type="button" class="account-mode-button" data-mode="register" aria-pressed="false">Create account</button>
+    </div>
+    <form class="account-form" novalidate>
+      <div class="account-name-field" hidden>
+        <label for="account-name">Name</label>
+        <input id="account-name" name="name" type="text" autocomplete="name" maxlength="80">
+      </div>
+      <div>
+        <label for="account-email">Email</label>
+        <input id="account-email" name="email" type="text" autocomplete="username" required>
+      </div>
+      <div>
+        <label for="account-password">Password</label>
+        <input id="account-password" name="password" type="text" autocomplete="current-password" maxlength="128" required>
+      </div>
+      <p class="account-form-message" role="alert"></p>
+      <button class="button button-primary account-submit" type="submit">Sign in</button>
+    </form>
+  `;
+
+  document.body.append(dialog);
+
+  const closeButton = dialog.querySelector(".account-dialog-close");
+  const modeButtons = dialog.querySelectorAll(".account-mode-button");
+  const form = dialog.querySelector(".account-form");
+  const nameField = dialog.querySelector(".account-name-field");
+  const nameInput = dialog.querySelector("#account-name");
+  const emailInput = dialog.querySelector("#account-email");
+  const passwordInput = dialog.querySelector("#account-password");
+  const submitButton = dialog.querySelector(".account-submit");
+  const message = dialog.querySelector(".account-form-message");
+  let mode = "login";
+
+  closeButton.addEventListener("click", () => dialog.close());
+  dialog.addEventListener("close", () => {
+    pendingCartAdd = null;
+  });
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+
+  modeButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      mode = button.dataset.mode;
+      modeButtons.forEach((item) => {
+        const active = item === button;
+        item.classList.toggle("is-active", active);
+        item.setAttribute("aria-pressed", String(active));
+      });
+      nameField.hidden = mode !== "register";
+      nameInput.required = mode === "register";
+      passwordInput.autocomplete = mode === "register" ? "new-password" : "current-password";
+      passwordInput.type = mode === "register" ? "password" : "text";
+      emailInput.type = mode === "register" ? "email" : "text";
+      submitButton.textContent = mode === "register" ? "Create account" : "Sign in";
+      dialog.querySelector("#account-dialog-title").textContent = mode === "register" ? "Create your account." : "Welcome back.";
+      message.textContent = "";
+    });
+  });
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    message.textContent = "";
+
+    if (mode === "login" && (emailInput.value.trim().length === 0 || passwordInput.value.trim().length === 0)) {
+      message.textContent = "Enter anything in both fields to sign in.";
+      if (emailInput.value.trim().length === 0) emailInput.focus();
+      else passwordInput.focus();
+      return;
+    }
+
+    if (mode === "register" && !form.checkValidity()) {
+      message.textContent = mode === "register"
+        ? "Enter your name, a valid email address, and a password of at least 8 characters."
+        : "Enter a valid email address and your password.";
+      form.reportValidity();
+      return;
+    }
+
+    submitButton.disabled = true;
+    modeButtons.forEach((button) => { button.disabled = true; });
+    submitButton.textContent = mode === "register" ? "Creating account…" : "Signing in…";
+
+    try {
+      let data;
+      let response;
+      if (window.location.protocol === "file:" || mode === "login") {
+        const demoUser = {
+          id: "demo-" + Date.now(),
+          name: mode === "register" ? nameInput.value.trim() : emailInput.value.trim(),
+          email: emailInput.value.trim(),
+          picture: ""
+        };
+        saveDemoAuth(demoUser);
+        data = { user: demoUser };
+        response = { ok: true };
+      } else {
+        response = await fetch("/api/auth/register", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: {
+          "Content-Type": "application/json",
+          "X-Requested-With": "XMLHttpRequest"
+        },
+        body: JSON.stringify({
+          name: nameInput.value,
+          email: emailInput.value,
+          password: passwordInput.value
+        })
+        });
+        data = await response.json();
+      }
+      if (!response.ok) throw new Error(data.message || "Sign-in failed.");
+
+      const queuedAdd = pendingCartAdd;
+      pendingCartAdd = null;
+      dialog.close();
+      const user = await updateAuthStatus();
+      if (queuedAdd && user) addMenuItemToCart(queuedAdd);
+      showAuthMessage(mode === "register" ? "Account created." : "Signed in successfully.");
+      form.reset();
+    } catch (error) {
+      message.textContent = error.message;
+    } finally {
+      submitButton.disabled = false;
+      modeButtons.forEach((button) => { button.disabled = false; });
+      submitButton.textContent = mode === "register" ? "Create account" : "Sign in";
+    }
+  });
+
+  return dialog;
+}
+
+const accountDialog = signInLink ? createAccountDialog() : null;
+
+if (signInLink && accountDialog) {
+  signInLink.addEventListener("click", () => accountDialog.showModal());
+}
+
+if (signOutButton) {
+  signOutButton.addEventListener("click", async () => {
+    signOutButton.disabled = true;
+    try {
+      if (window.location.protocol === "file:" || readDemoAuth()) {
+        clearDemoAuth();
+        await updateAuthStatus();
+        signOutButton.disabled = false;
+        return;
+      }
+      const response = await fetch("/auth/logout", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "X-Requested-With": "XMLHttpRequest" }
+      });
+      if (!response.ok) throw new Error(`Logout failed with status ${response.status}`);
+      await updateAuthStatus();
+    } catch (error) {
+      console.error("Could not sign out.", error);
+      showAuthMessage("Sign-out failed. Please try again.");
+    } finally {
+      signOutButton.disabled = false;
+    }
+  });
+}
+
+const authParams = new URLSearchParams(window.location.search);
+if (authParams.get("signin") === "success") {
+  showAuthMessage("Signed in successfully.");
+} else if (authParams.get("signin") === "failed") {
+  showAuthMessage("Google sign-in failed. Please try again.");
+}
+
+updateAuthStatus();
+
+document.querySelector("#current-year").textContent = String(new Date().getFullYear());
+  </script>
+</body>
+</html>
